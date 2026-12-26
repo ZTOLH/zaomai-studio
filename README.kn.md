@@ -1,0 +1,41 @@
+[简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Nigerian Pidgin](README.pcm.md) · [مصرى](README.ar.md) · [मराठी](README.mr.md) · [Tiếng Việt](README.vi.md) · [తెలుగు](README.te.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [Türkçe](README.tr.md) · [لہندا پنجابی](README.pa.md) · [தமிழ்](README.ta.md) · [粵語](README.yue.md) · [吳語](README.wuu.md) · [فارسی (ایران)](README.fa.md) · [ไทย](README.th.md) · [ગુજરાતી](README.gu.md) · **ಕನ್ನಡ**
+
+# ZAOMAI LAB — ಬ್ರೌಸರ್ ಧ್ವನಿ ಸ್ಫೋಟಕ
+
+ಸಂಪೂರ್ಣವಾಗಿ ಸ್ಥಿರ, ಕೇವಲ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಚಲಿಸುವ ಅತ್ಯಂತ ಗಟ್ಟಿಯಾದ ಸಂಗೀತ ಜನರೇಟರ್. ಹಾಡು ಬಿಡಿ, ತೀವ್ರತೆಯ ಮಟ್ಟ ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು JavaScript DSP ನಿಂದ ಎಲ್ಲವನ್ನೂ ಸ್ಥಳೀಯವಾಗಿ ರೆಂಡರ್/ರಫ್ತು ಮಾಡಿ. ಹಿಂಭಾಗವಿಲ್ಲ, ಅಪ್‌ಲೋಡ್ ಇಲ್ಲ, ಲಾಗಿನ್ ಇಲ್ಲ — index.html ತೆರೆದರೆ ಸಾಕು.
+
+## ಪ್ರಮುಖ ವೈಶಿಷ್ಟ್ಯಗಳು
+
+- ನಾಲ್ಕು ಏರುತ್ತಿರುವ ಮಟ್ಟಗಳು: Normal / Super / Pro Max / Firecracker Blast, ಗುರಿ -8.0 ರಿಂದ -3.5 LUFS
+- ಶುದ್ಧ ಮಾದರಿ-ಮಟ್ಟದ JavaScript DSP: EQ, drive, ಹಾರ್ಡ್ ಕ್ಲಿಪ್, tanh ಸ್ಯಾಚುರೇಶನ್, ಬಿಟ್-ಕ್ರಷ್, ಸಂಕೋಚನ/ಮಿತಿ, BS.1770-4 ಗಟ್ಟಿತನ ಮತ್ತು ನಿಜ-ಶೃಂಗ ಸಮೀಕರಣ
+- ಒಳಿನೆ: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (ಗರಿಷ್ಠ 300 MB / 10 ನಿಮಿಷ)
+- 7 ರಫ್ತು ಸ್ವರೂಪಗಳು (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), 4-ಮಟ್ಟದ ZIP ಪ್ಯಾಕ್ ಮತ್ತು 1600×1200 ಹೋಲಿಕೆ PNG
+- ಎರಡು ಅಂತರ್ನಿರ್ಮಿತ ಸಂಶ್ಲೇಷಿತ ಡೆಮೊ ಹಾಡುಗಳು, A/B ಹೋಲಿಕೆ ಮತ್ತು ಸ್ವಯಂಚಾಲಿತ DSP/ರಫ್ತು ಪರೀಕ್ಷೆಗಳು
+
+## ತ್ವರಿತ ಪ್ರಾರಂಭ
+
+Chrome / Edge 120+ ನಲ್ಲಿ `index.html` ತೆರೆಯಿರಿ ಅಥವಾ [ಲೈವ್ ಡೆಮೊ](https://ztolh.github.io/zaomai-studio/) ನೋಡಿ.
+ಹಾಡು ಬಿಡಿ ಅಥವಾ ಡೆಮೊ ಆಯ್ಕೆಮಾಡಿ, ಮಟ್ಟ ಆಯ್ಕೆಮಾಡಿ, Start ಒತ್ತಿ, A/B ಹೋಲಿಸಿ ಬೇಕಾದ ಸ್ವರೂಪದಲ್ಲಿ ರಫ್ತು ಮಾಡಿ.
+ಸ್ವಯಂಚಾಲಿತ ಪರೀಕ್ಷೆಗಳು (Node 18+):
+```bash
+node test/dsp.test.cjs
+node test/export.test.cjs
+```
+
+## ಸಿಸ್ಟಮ್ ಅವಶ್ಯಕತೆಗಳು
+
+ಆಧುನಿಕ ಬ್ರೌಸರ್ (Chrome / Edge 120+ ಶಿಫಾರಸು); OGG Opus ರಫ್ತಿಗೆ WebCodecs AudioEncoder ಇರುವ Chromium ಅಗತ್ಯ.
+
+## ಟಿಪ್ಪಣಿಗಳು
+
+- ಫಲಿತಾಂಶವನ್ನು ಬಹಳ ಗಟ್ಟಿಯಾಗಿ ಮಾಸ್ಟರ್ ಮಾಡಲಾಗಿದೆ (-8 ರಿಂದ ಸುಮಾರು -4 LUFS), ಸಾಮಾನ್ಯ ಸ್ಟ್ರೀಮಿಂಗ್ ಸಂಗೀತಕ್ಕಿಂತ ಬಹಳ ಹೆಚ್ಚು: ಸಿಸ್ಟಮ್ ಧ್ವನಿಯನ್ನು ಕನಿಷ್ಠಕ್ಕೆ ಇಳಿಸಿ ಪ್ರಾರಂಭಿಸಿ ಮತ್ತು ದೀರ್ಘಕಾಲ ಹೆಡ್‌ಫೋನ್ ಬಳಸುವುದನ್ನು ತಪ್ಪಿಸಿ.
+- ಧ್ವನಿಯು ಪ್ರಸ್ತುತ ಟ್ಯಾಬ್‌ನ ಮೆಮೊರಿಯಲ್ಲಿ ಮಾತ್ರ ಡಿಕೋಡ್ ಆಗುತ್ತದೆ ಮತ್ತು ಎಂದಿಗೂ ಅಪ್‌ಲೋಡ್ ಆಗುವುದಿಲ್ಲ.
+
+## ಪರವಾನಗಿ ಮತ್ತು ಕೃತಜ್ಞತೆ
+
+ಯೋಜನೆಯ ಕೋಡ್‌ಗೆ ಸ್ಪಷ್ಟವಾದ ಮುಕ್ತ-ಮೂಲ ಪರವಾನಗಿ ಇಲ್ಲ; ಸೇರಿಸಿದ lamejs / LAME LGPL-3.0 — ನೋಡಿ THIRD_PARTY_NOTICES.md.
+
+---
+
+ಸಂಪೂರ್ಣ ವಿವರ, ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಮತ್ತು ತಾಂತ್ರಿಕ ಟಿಪ್ಪಣಿಗಳಿಗಾಗಿ ನೋಡಿ [ಸಂಪೂರ್ಣ ಚೀನೀ ದಸ್ತಾವೇಜು](README.md)
+
