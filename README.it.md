@@ -1,0 +1,40 @@
+[简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · **Italiano**
+
+# ZAOMAI LAB — generatore audio ad alto volume nel browser
+
+Un generatore musicale a volume estremo completamente statico e solo browser. Trascina un brano, scegli un livello: tutto il DSP e l'esportazione avvengono in locale. Nessun backend, upload o login: apri index.html.
+
+## Funzionalità principali
+
+- Quattro livelli crescenti: Normal / Super / Pro Max / Firecracker, con target da -8,0 a -3,5 LUFS
+- DSP puro in JavaScript a livello di campione: EQ, drive, hard clip, saturazione tanh, bit-crush, compressore/limitatore, misura BS.1770-4 e normalizzazione true peak
+- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+- 7 formati di esportazione (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ZIP dei 4 livelli e PNG comparativo 1600×1200
+- Due brani demo sintetizzati, confronto A/B e test automatici
+
+## Avvio rapido
+
+Apri `index.html` in Chrome / Edge 120+ oppure usa la [demo online](https://ztolh.github.io/zaomai-studio/).
+Trascina un brano o scegli una demo, seleziona il livello, avvia, confronta A/B ed esporta.
+Test automatici (Node 18+):
+```bash
+node test/dsp.test.cjs
+node test/export.test.cjs
+```
+
+## Requisiti
+
+Browser moderno (Chrome / Edge 120+ consigliato); OGG Opus richiede Chromium con WebCodecs AudioEncoder.
+
+## Note
+
+- L'output è masterizzato molto forte (-8 circa -4 LUFS): porta prima il volume di sistema al minimo ed evita lunghe sessioni con le cuffie.
+- L'audio viene decodificato solo nella memoria della scheda e non viene mai caricato su server.
+
+## Licenza e crediti
+
+Il codice del progetto non dichiara una licenza open source esplicita; lamejs / LAME è LGPL-3.0, vedi THIRD_PARTY_NOTICES.md.
+
+---
+
+Per dettagli completi, screenshot e note tecniche, consultare [Documentazione completa in cinese](README.md)

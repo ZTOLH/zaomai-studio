@@ -1,3 +1,5 @@
+**简体中文** · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md)
+
 # 炸麦实验室 · ZAOMAI LAB
 
 一个**纯静态、纯浏览器**的炸麦音乐生成器。把歌拖进去，选一档火力，直接在本地生成并导出成品。

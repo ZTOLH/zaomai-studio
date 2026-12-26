@@ -1,0 +1,40 @@
+[简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Português](README.pt.md) · [Italiano](README.it.md)
+
+# ZAOMAI LAB — Browser-Lautstärke-Generator
+
+Ein rein statischer, ausschließlich im Browser laufender Generator für extrem laute Musik. Titel hineinziehen, Stufe wählen — DSP und Export laufen komplett lokal. Kein Backend, kein Upload, kein Login: einfach index.html öffnen.
+
+## Hauptfunktionen
+
+- Vier steigende Stufen: Normal / Super / Pro Max / Firecracker, Ziel-Lautstärke -8,0 bis -3,5 LUFS
+- Reines JavaScript-DSP auf Sample-Ebene: EQ, Drive, Hard Clip, tanh-Sättigung, Bit-Crush, Kompressor/Limiter, BS.1770-4-Messung und True-Peak-Normalisierung
+- Eingaben: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max. 300 MB / 10 Min.)
+- 7 Exportformate (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ZIP aller vier Stufen und 1600×1200-Vergleichs-PNG
+- Zwei integrierte synthetische Demo-Titel, A/B-Vergleich und automatisierte Tests
+
+## Schnellstart
+
+Öffne `index.html` in Chrome / Edge 120+ oder nutze die [Online-Demo](https://ztolh.github.io/zaomai-studio/).
+Titel hineinziehen oder Demo wählen, Stufe auswählen, starten, A/B vergleichen und exportieren.
+Automatisierte Tests (Node 18+):
+```bash
+node test/dsp.test.cjs
+node test/export.test.cjs
+```
+
+## Systemanforderungen
+
+Moderner Browser (Chrome / Edge 120+ empfohlen); OGG Opus erfordert Chromium mit WebCodecs AudioEncoder.
+
+## Hinweise
+
+- Die Ausgabe ist mit -8 bis ca. -4 LUFS deutlich lauter als normale Streaming-Musik: Systemlautstärke zuerst auf Minimum stellen und langes Hören mit Kopfhörern vermeiden.
+- Audio wird nur im Speicher des aktuellen Tabs dekodiert und nie hochgeladen.
+
+## Lizenz und Nachweise
+
+Für den Projektcode ist keine explizite Open-Source-Lizenz angegeben; lamejs / LAME steht unter LGPL-3.0, siehe THIRD_PARTY_NOTICES.md.
+
+---
+
+Alle Details, Screenshots und technische Hinweise finden Sie in [Vollständige chinesische Dokumentation](README.md)
