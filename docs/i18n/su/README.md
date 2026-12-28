@@ -2,20 +2,20 @@
 
 # ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-Hiji generator musik murni statis, browser-only sora. Drop dina lagu, milih tingkat intensitas, sarta render / ékspor sagalana sacara lokal kalawan JavaScript DSP. No backend, no uploads, no login ⁇ ngan muka index.html.
+Generator musik sora anu statis, ngan ukur browser. Lebetkeun lagu, pilih tingkat inténsitas, sareng render / ékspor sadayana sacara lokal nganggo JavaScript DSP. Teu aya backend, teu diunggah, henteu login ⁇ ngan buka index.html.
 
 ## Fitur-fitur
 
-- Opat tingkat escalating: Normal / Super / Pro Max / Firecracker Blast, sasaran -8.0 mun -3.5 LUFS
-- DSP JavaScript murni tingkat sampel: EQ, drive, klip keras, saturasi tanh, bit-crush, komprési / watesan, BS.1770-4 kacida luyu jeung normalization vérni-puncak
-- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 format ékspor (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ditambah bundel ZIP 4 tingkat jeung 1600×1200 comparison PNG
-- Dua lagu demo sintétik diwangun-di, A / B perbandingan jeung otomatis DSP / ékspor tés
+- Opat tingkat escalating: Normal / Super / Pro Max / Firecracker Blast, nargétkeun -8.0 ka -3.5 LUFS
+- DSP JavaScript tingkat sampel murni: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
+- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maksimal 300 MB / 10 mnt)
+- 7 format ékspor (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ditambah hiji bundel ZIP 4 tingkat jeung 1600 × 1200 ngabandingkeun PNG
+- Dua lagu demo disintésis diwangun-di, A / B ngabandingkeun jeung DSP otomatis / tés ékspor
 
 ## Mimiti Gancang
 
-Buka `index.html` di Chrome / Edge 120+ atawa buka [demo live](https://ztolh.github.io/zaomai-studio/).
-Ngundeur lagu atawa milih demo, pilih tingkat, klik Start, ngabandingkeun A / B jeung ékspor dina format nu dipilih.
+Buka `index.html` di Chrome / Tepi 120+ atawa nganjang ka [live demo] ((https://ztolh.github.io/zaomai-studio/).
+Lebetkeun lagu atawa pilih demo, pilih tingkat, klik Start, bandingkeun A/B jeung ékspor dina format nu dipilih.
 Tés otomatis (Node 18+):
 ```bash
 node test/dsp.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Syarat
 
-Browser modéren (Chrome / Edge 120+ disarankeun); OGG Opus ékspor merlukeun Chromium kalawan WebCodecs AudioEncoder.
+Browser modéren (Chrome / Edge 120+ disarankeun); ékspor OGG Opus merlukeun Chromium kalawan WebCodecs AudioEncoder.
 
 ## Catetan
 
-- Kaluaran diwasa sora (-8 mun ngeunaan -4 LUFS), jauh leuwih luhur musik streaming normal: mimitian jeung volume sistem minimum sarta ulah sesi headphone panjang.
-- Audio téh diédit ngan dina mémori tab ayeuna jeung teu pernah dimuat.
+- Kaluaran mastered pisan (-8 nepi ka kira-kira -4 LUFS), jauh di luhur musik streaming normal: mimitian ku volume sistem dina minimum jeung nyingkahan sesi headphone panjang.
+- Audio ngan dikodekeun dina mémori tab ayeuna jeung teu pernah diunggah.
 
 ## Lisénsi & Kredit
 
-Kode proyék teu boga lisénsi open-source eksplisit; bundled lamejs / LAME nyaéta LGPL-3.0 ⁇ tingali THIRD_PARTY_NOTICES.md.
+Kodeu proyék teu boga lisénsi open-source eksplisit; lamejs / LAME dibundel nyaéta LGPL-3.0 ⁇ tingali THIRD_PARTY_NOTICES.md.
 
 ---
 

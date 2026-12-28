@@ -1,21 +1,21 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB ⁇ Blaster Loudness Browser
+# ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-Generator musik sing mung statis, browser-mung. Nglebokake trek, pilih level intensitas, lan render / ekspor kabeh kanthi lokal nganggo JavaScript DSP. Ora ana backend, ora upload, ora mlebu ⁇ bukak index.html.
+Generator musik kanthi swara banter statis, mung browser. Selehake trek, pilih tingkat intensitas, lan render / ekspor kabeh kanthi lokal nganggo JavaScript DSP. Ora ana backend, ora diunggah, ora mlebu ⁇ mung mbukak index.html.
 
 ## Fitur
 
-- Papat tingkat escalating: Normal / Super / Pro Max / Firecracker Blast, target -8.0 kanggo -3.5 LUFS
-- DSP JavaScript tingkat sampel murni: EQ, drive, klip keras, saturasi tanh, bit-crush, kompresi / watesan, BS.1770-4 ketinggian lan normaalisasi puncak nyata
-- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 format ekspor (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ditambah bundel ZIP 4 tingkat lan comparison PNG 1600×1200
-- Rong trek demo sintesis sing dibangun, perbandingan A / B lan tes DSP / ekspor otomatis
+- Papat tingkat eskalasi: Normal / Super / Pro Max / Firecracker Blast, target -8.0 nganti -3.5 LUFS
+- DSP JavaScript tingkat conto murni: EQ, drive, klip hard, saturasi tanh, bit-crush, kompresi / mbatesi, BS.1770-4 swara lan normalisasi puncak sejati
+- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maksimal 300 MB / 10 menit)
+- 7 format ekspor (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ditambah paket ZIP 4 tingkat lan 1600 × 1200 perbandingan PNG
+- Loro trek demo sing disintesis, perbandingan A / B lan tes DSP / ekspor otomatis
 
 ## Wiwit cepet
 
-Bukak `index.html` ing Chrome / Edge 120+ utawa bukak [demo urip](https://ztolh.github.io/zaomai-studio/).
-Ngundhuh trek utawa milih demo, pilih level, klik Mulai, mbandhingake A / B lan ekspor ing format sing dipilih.
+Bukak `index.html` ing Chrome / Edge 120+ utawa ngunjungi [live demo] ((https://ztolh.github.io/zaomai-studio/).
+Drop ing trek utawa milih demo, pilih tingkat, klik Mulai, mbandhingaké A / B lan ngekspor ing format sing dipilih.
 Tes otomatis (Node 18+):
 ```bash
 node test/dsp.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Syarat
 
-Browser modern (Chrome / Edge 120+ dianjurake); ekspor OGG Opus mbutuhake Chromium kanthi WebCodecs AudioEncoder.
+Browser modern (Chrome / Edge 120+ dianjurake); Ekspor OGG Opus mbutuhake Chromium kanthi WebCodecs AudioEncoder.
 
 ## Cathetan
 
-- Output diwasa kanthi swara (-8 nganti udakara -4 LUFS), luwih dhuwur tinimbang musik streaming normal: wiwiti kanthi volume sistem paling sithik lan aja sesi headphone sing dawa.
-- Audio mung dicode ing memori tab saiki lan ora pernah diunggah.
+- Output dikuasai kanthi banter (-8 nganti udakara -4 LUFS), luwih dhuwur tinimbang musik streaming normal: wiwiti kanthi volume sistem minimal lan aja nganti sesi headphone sing dawa.
+- Audio mung didhekode ing memori tab saiki lan ora tau diunggah.
 
 ## Lisensi & Kredit
 
-Kode proyek ora duwe lisensi open-source sing jelas; lamejs / LAME bundled LGPL-3.0 ⁇ deleng THIRD_PARTY_NOTICES.md.
+Kode proyek ora duwe lisensi open-source sing jelas; lamejs / LAME sing dikemas yaiku LGPL-3.0 ⁇ waca THIRD_PARTY_NOTICES.md.
 
 ---
 
