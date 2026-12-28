@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# I-ZAOMAI LAB ⁇ Isiphequluli se-Loudness Blaster
+# ZAOMAI LAB — Browser Loudness Blaster
 
-Umvelisi womculo ophezulu, ozinzileyo kuphela kwibrowser. Dlala ithrekhi, ukhethe inqanaba lokuqina, kwaye wenze / uthumele yonke into kwindawo ngeJavaScript DSP. Akukho ngasemva, akukho ukulayisha, akukho ukungena ngemvume ⁇ vula nje index.html
+Ukwenza kwa mabopela, umthetho wokuphela, ukwazi kwenzelelo lokho. Ukwenza kwenzelelo, amalisa kwenzelelo, kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo kwenzelelo k
 
 ## Iimpawu
 
-- Amanqanaba amane okuhamba: Eqhelekileyo / Super / Pro Max / Firecracker Blast, ejolise -8.0 ukuya -3.5 LUFS
-- I-JavaScript DSP enobungqina obucocekileyo kwinqanaba lesampula: EQ, idrayivu, iklip yomnqwazi onzima, ukuxinana kwe-tanh, i-bit-crush, uxinzelelo / umda, i-BS.1770-4 loudness kunye nokuqhelekileyo okuphezulu
-- Ukufakwa: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 iifomati zokuthumela ngaphandle (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), kunye ne-4-level ZIP bundle kunye 1600 × 1200 ukuthelekisa PNG
-- I-DSP / iimvavanyo ezizenzekelayo
+- Lethu lwezela esikhathi: Normal / Super / Pro Max / Firecracker Blast, amalaza -8.0 kweli -3.5 LUFS
+- DSP ya JavaScript ya mthetho ya mthetho: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
+- Ukwenza: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (imizwa 300 MB / 10 min)
+- 7 izilwandle zokuphela (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ukwazi 4-izilwandle zokuphela ZIP, kwesibili 1600×1200 kwenziwe PNG
+- Ukwenza umsebenzi wokwenza wokwenza, ukwenza wokwenza kwenze kwenze, kwesibili kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze
 
 ## Qalisa Ngokukhawuleza
 
-Vula i-`index.html` kwiChrome / Edge 120+ okanye tyelela [ukuhlalutya bukhoma](https://ztolh.github.io/zaomai-studio/).
-Yenza umzila okanye ukhethe isiboniso, khetha inqanaba, nqakraza kuQala, thelekisa i-A / B kwaye uthumele kwifomathi oyikhethileyo.
-Uvavanyo oluzenzekelayo (umhlathi 18+):
+Ubukhali `index.html` ya Chrome / Edge 120+ oyo wana kwenza [https://ztolh.github.io/zaomai-studio/](https://ztolh.github.io/zaomai-studio/)
+Bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, bokupha ukwazi lokho, b
+Imla ezingeza (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Iimfuno
 
-Isiphequluli samanje (i-Chrome / Edge 120+ icetyiswa); Ukuthumela i-OGG Opus kufuna i-Chromium ene-WebCodecs AudioEncoder.
+Browser elandla (Chrome / Edge 120+ abantu); OGG Opus amabala amandla kwenza kwenzelela WebCodecs AudioEncoder.
 
 ## Amanqaku
 
-- Ukuphuma kulawulwa ngokuvakalayo (-8 ukuya kwi-4 LUFS), ngaphezu komculo oqhelekileyo wokudlulisa: qala ngomthamo womgaqo ubuncinane uze uphephe iintetho zeentloko ezinde.
-- Umsindo ucocwa kuphela kwimemori yethebhu yangoku kwaye awuzukufakwa.
+- Ukwenza wokuphela kwenza kakhulu (-8 okuphela -4 LUFS), umthetho kakhulu kwenza kwenza kakhulu: amandla kakhulu kwenza kakhulu ngemba kakhulu kwenza kakhulu.
+- Ukuthi abantu abakho kwenza kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzelelo esikhetha kwenzele
 
 ## Iilayisensi & iikhredithi
 
-Ikhowudi yeprojekthi ayinayo ilayisensi evulekileyo; i-lamejs / LAME ehlanganisiweyo yi-LGPL-3.0 ⁇ bona i-THIRD_PARTY_NOTICES.md.
+Ukwenza kodwa kwenzelelo ya kusuka kwenza; kwenza lamejs / LAME uthi ezaLGPL-3.0 — amalisa THIRD_PARTY_NOTICES.md.
 
 ---
 
