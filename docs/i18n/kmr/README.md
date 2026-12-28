@@ -2,20 +2,20 @@
 
 # ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-A bi hêsanî statîk, tenê browser-generator music deng. Drop a track, hilbijêre asta tundî, û render / export her tiştê li cihê bi JavaScript DSP. No backend, no uploads, no login ⁇ tenê index.html vekirî.
+A bi temamî statîk, browser-tenê generator music bilind. Drop li track, hilbijêre a asta xurtbûnê de, û render / export her tiştê xwecihî bi JavaScript DSP. No backend, no uploads, no login ⁇ just open index.html.
 
 ## Taybetî
 
-- Çar asta bilindbûnê: Normal / Super / Pro Max / Firecracker Blast, armanc -8.0 ji -3.5 LUFS
-- Pure sample-level JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness û normalîzeya rastîn-peak
-- Enpûş: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 formatên derve (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), li gel 4 pileya ZIP-ê ya asta 4 û a 1600×1200 ji nisbît PNG
-- Du li nav çêkirin demo track, A / B têkildarî û DSP / tesîrên otomatîk export
+- Çar astên zêdebûnê: Normal / Super / Pro Max / Firecracker Blast, armanc -8.0 to -3.5 LUFS
+- DSP-ya JavaScript ya asta nimûneyê ya paqij: EQ, drive, hard clip, tanh saturation, bit-crush, compression / limiting, BS.1770-4 loudness and true-peak normalization
+- Inputs: MP3, WAV, FLAC, OGG / OGA, M4A, AAC, Opus, AIFF / AIF, WebM (max 300 MB / 10 min)
+- 7 formatên derhanînê (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), herweha paketa ZIP a 4 asta û 1600 × 1200 berhevdana PNG
+- Du built-in tracks demo synthesized, A / B berhevdana û testên DSP / export automated
 
 ## Destpêkirina Zû
 
-`index.html` li Chrome / Edge 120+ vekirî an jî serdana [demonyaya zindî](https://ztolh.github.io/zaomai-studio/).
-Drop a track an hilbijêre demo, level hilbijêre, click Start, A / B lihevdexistin û di formatê ku hûn hilbijartine export.
+`index.html` di Chrome / Edge 120+ de vekin an jî [live demo] ((https://ztolh.github.io/zaomai-studio/) ziyaret bikin.
+Drop li track an hilbijêre demo, pick a asta, click Start, berhevdana A / B û derhanîna di format te hilbijartin.
 Testên otomatîk (Node 18+):
 ```bash
 node test/dsp.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Pêdiviyên
 
-Browser modern (Chrome / Edge 120+ pêşniyarkirin); OGG Opus export pêwîst Chromium bi WebCodecs AudioEncoder.
+Browser Modern (Chrome / Edge 120+ pêşniyar); OGG Opus export pêdivî bi Chromium bi WebCodecs AudioEncoder.
 
 ## Notên
 
-- Derxistina bi dengê bilind (-8 heta nêzîkî -4 LUFS) tê desthilatdar kirin, gelekî li jor muzîka streaming normal e: bi volume sîstema herî kêm destpê bikin û rûniştên headphone dirêj dûr bikevin.
-- Audio tenê di bîra tab niha de tê dekodkirin û tu carî neyê barkirin.
+- Output bi dengê bilind (-8 ji bo li ser -4 LUFS) mastered, gelekî li jor normal streaming music: dest bi volume sîstema di minimum û dûr rûniştinên headphone dirêj.
+- Audio bi tenê li bîra tab niha de decoded û qet barkirin.
 
 ## License & Credits
 
-Kodê projeyê nîne lîsanseke vekirî ya çavkaniya vekirî; lamejs / LAME bihevhatî LGPL-3.0 ye ⁇ dibînin THIRD_PARTY_NOTICES.md.
+Kodê projeyê lîsansek çavkaniya vekirî ya zelal nîne; lamejs / LAME LGPL-3.0 e ⁇ bibînin THIRD_PARTY_NOTICES.md.
 
 ---
 

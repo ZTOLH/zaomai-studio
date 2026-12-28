@@ -2,21 +2,21 @@
 
 # ZAOMAI LAB ⁇ Isiphequluli Loudness Blaster
 
-Umshini wokudala umculo ophakeme ozenzakalelayo, owenziwe ngesiphequluli kuphela. Faka ithrekhi, khetha izinga lokuqina, bese uveza / uthumela konke endaweni ngeJavaScript DSP. Akukho-backend, akukho ukulayisha, akukho ukungena ngemvume ⁇ vula nje i-index.html
+I-generator yomculo wezwi eliphezulu engashintshi, esebenza kusiphequluli kuphela. Faka ithrekhi, ukhethe izinga lokuqina, futhi wenze / uthumele yonke into endaweni yangakini nge-JavaScript DSP. Ayikho i-backend, akukho ukulayisha, akukho ukungena ngemvume ⁇ vele uvule index.html.
 
 ## Izici
 
-- Izinga ezine eziphakeme: Okujwayelekile / Super / Pro Max / Firecracker Blast, okuhloswe ngalo -8.0 kuya ku -3.5 LUFS
-- I-JavaScript DSP ehlanzekile yezinga lesampula: i-EQ, idrayivu, ikliphu elukhuni, ukugcwala kwe-tanh, ukucindezela okuncane, ukucindezelwa / umkhawulo, i-BS.1770-4 i-latency kanye nokujwayelekile okuphezulu
-- Ukufakwa: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 zokuthekelisa takhiwo (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus 4 ezingeni ZIP iqoqo futhi 1600 × 1200 ukuqhathanisa PNG
-- Izingoma ezimbili zokuhlola ezakhelwe ngaphakathi, ukuqhathanisa kwe-A / B nokuhlolwa okuzenzakalelayo kwe-DSP / ukuthekelisa
+- Amazinga amane akhuphukayo: Okujwayelekile / Super / Pro Max / Ukuqhuma kwe-Firecracker, okubhekiswe ku -8.0 kuya ku -3.5 LUFS
+- I-JavaScript DSP esezingeni lesampula: EQ, idrayivu, i-hard clip, ukusuthiswa kwe-tanh, ukuchotshozwa kwamabhithi, ukucindezela / ukukhawulela, i-BS.1770-4 ukuphakama komsindo nokujwayelekile okuyiqiniso
+- Okufakiwe: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (okungenani 300 MB / 10 amaminithi)
+- Amafomethi wokuthekelisa ayi-7 (i-WAV 16/24/32f, i-MP3, i-FLAC, i-OGG Opus, i-AIFF), kanye neqoqo le-ZIP elinamazinga ama-4 ne-1600 × 1200 ukuqhathanisa i-PNG
+- Izingoma ezimbili ezihlanganisiwe ze-demo, ukuqhathanisa kwe-A / B kanye nokuhlolwa okuzenzakalelayo kwe-DSP / ukuthekelisa
 
 ## Qala Ngokushesha
 
-Vula i-`index.html` ku-Chrome / Edge 120 + noma uvakashele [ukudluliswa bukhoma](https://ztolh.github.io/zaomai-studio/).
-Faka ithrekhi noma ukhethe idemo, khetha izinga, chofoza Qala, qhathanisa A / B bese ukuthekelisa ifomethi oyikhethile.
-Ukuhlolwa okuzenzakalelayo (inothi 18+):
+Vula i-`index.html` ku-Chrome / Edge 120+ noma uvakashele [idemo bukhoma] ((https://ztolh.github.io/zaomai-studio/).
+Faka ithrekhi noma ukhethe i-demo, khetha izinga, chofoza u-Qala, qhathanisa A/B bese uthumela ngefomethi oyikhethile.
+Ukuhlolwa okuzenzakalelayo (iNode 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Izidingo
 
-Isiphequluli sesimanje (i-Chrome / Edge 120 + inconyelwe); Ukuthekelisa i-OGG Opus kudinga i-Chromium ene-WebCodecs AudioEncoder.
+Isiphequluli sesimanje (Kunconywa i-Chrome / Edge 120+); ukuthekelisa i-OGG Opus kudinga i-Chromium ene-WebCodecs AudioEncoder.
 
 ## Amanothi
 
-- Umphumela ulawulwa ngokuzwakalayo (-8 kuya ku-4 LUFS), okuphezulu kakhulu kunomculo ojwayelekile wokusakaza: qala ngevolumu yesistimu okungenani futhi ugweme izikhathi ezinde zamahedfoni.
-- Umsindo uyahlanjululwa kuphela enkumbulweni yethebhu yamanje futhi awukaze ulayishwe.
+- Umsindo wokukhipha ulawulwa kakhulu (-8 kuya cishe ku-4 LUFS), ungaphezulu kakhulu komculo ojwayelekile wokusakaza: qala ngevolumu yohlelo okungenani futhi ugweme izikhathi ezinde zamahedfoni.
+- Umsindo uhunyushwa kuphela enkumbulweni yethebhu yamanje futhi ungalokothi ulayishwe.
 
 ## Amalayisense Nezikweletu
 
-Ikhodi yephrojekthi ayinayo ilayisense evulekile; i-lamejs / LAME ehlanganisiwe yi-LGPL-3.0 ⁇ bheka i-THIRD_PARTY_NOTICES.md.
+Ikhodi yephrojekthi ayinayo ilayisense yomthombo ovulekile; i-lamejs / LAME ehlanganisiwe yi-LGPL-3.0 ⁇ bheka THIRD_PARTY_NOTICES.md.
 
 ---
 
