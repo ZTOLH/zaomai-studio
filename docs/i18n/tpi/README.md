@@ -2,20 +2,20 @@
 
 # ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-Wanpela glasen generator i stap nating, na em i save yusim browser tasol. Kam insait long wanpela song, makim wanpela strong bilong en, na redim/eksport olgeta samting long ples wantaim JavaScript DSP. I no gat backend, i no gat uploads, i no bin login ⁇ opim index.html tasol.
+Wanpela purely static, browser-only loud music generator. Drop long wanpela track, makim intensiti level, na render/export olgeta samting lokol wantaim JavaScript DSP. No backend, no uploads, no login ⁇ opim tasol index.html.
 
 ## Ol samting
 
-- 4-pela lo i wok long kamap strong: Normal / Super / Pro Max / Firecracker Blast, aim bilong -8.0 i go inap -3.5 LUFS
-- DSP bilong JavaScript long hap bilong sampla: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness na true peak normalization
-- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maus 300 MB / 10 min)
-- 7 eksport format (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), na 4-pela level ZIP bundle na 1600×1200 comparison PNG
-- Tupela displa displa disla i stap insait long en, A/B comparison na automated DSP/export tests
+- Fopela mak i go antap: Normal / Super / Pro Max / Firecracker Blast, aim long -8.0 i go -3.5 LUFS
+- JavaScript DSP bilong sampela-nivel: EQ, draiv, hard klip, tanh saturation, bit-crush, kompresen/limitim, BS.1770-4 loudness na tru-pik normalisasi
+- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (bikpela mak 300 MB / 10 min)
+- 7 ekspot fomet (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), na 4-pela level ZIP bundle na 1600×1200 PNG komparaison
+- Tupela bin wokim insait long ol sintesis demo track, A/B komparesen na automat DSP/eksport tes
 
 ## Kisim Wok hariap
 
-Open `index.html` long Chrome / Edge 120+ o go lukim [live demo](https://ztolh.github.io/zaomai-studio/).
-Painim wanpela tok o makim wanpela demo, makim wanpela level, klik Start, skelim A/B na salim i go long narapela format.
+Opim `index.html` long Chrome / Edge 120+ o go lukim [live demo] ((https://ztolh.github.io/zaomai-studio/).
+Putim wanpela track o makim wanpela demo, makim wanpela level, klikim Start, skelim A/B na salim long format yu bin makim.
 Ol masin bilong traim (Node 18+):
 ```bash
 node test/dsp.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Ol samting ol i mas mekim
 
-Modern browser (Chrome / Edge 120+ i gutpela); OGG Opus eksport i mas kisim Chromium wantaim WebCodecs AudioEncoder.
+Ol nupela browser (Chrome / Edge 120+ i gutpela); OGG Opus ekspot i mas Chromium wantaim WebCodecs AudioEncoder.
 
 ## Ol not
 
-- Ol i save mekim gut long maus bilong ol (-8 - 4 LUFS), na dispela i winim tru olgeta narapela musik: kirap long liklik taim tasol na abrusim longpela hap bilong putim yau long haus sel.
-- Ol i save rausim tok bilong en long hap bilong memori bilong dispela hap na ol i no inap putim em.
+- Ol i save putim bikpela nois (-8 i go inap -4 LUFS), winim ol musik bilong bipo.
+- Ol i save raitim ol tok long memori bilong dispela liklik buk tasol na ol i no save putim long kompiuta.
 
 ## Tok Pisin na Ol Kredit
 
-Program i no gat wanpela laisens bilong opens-source; bung lamejs / LAME em LGPL-3.0 ⁇ lukim THIRD_PARTY_NOTICES.md.
+Dispela projek kod i no gat wanpela op source lisens; lamejs / LAME em LGPL-3.0 ⁇ lukim THIRD_PARTY_NOTICES.md.
 
 ---
 

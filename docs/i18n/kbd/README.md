@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Заомаи Лаб - браузерым и гукъыдэж хъумэн
+#  ⁇ Browser Loudness Blaster
 
-IэщIагъэлIхэр
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ ️ ⁇ 🔥 ⁇ ️ ⁇ 💪 ⁇ ️ ⁇ ⁇ ️ ⁇ ⁇ ️ ⁇ 
 
 ## Iэмалхэр
 
-- ЩIы щIыпIэ 4: IэщIыб/ Супер/ Про Макс/ ПщIащхьэм и блэкIар, -8.0-м щыщу -3.5 LUFS
-- IэщIагъэлI 10-м щIигъум я лэжьыгъэр:
-- Iэмалхэр: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (макс. 300 MB / 10 мин)
-- 7-нэ экспорт форматхэр (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), плюс 4-хэм я ZIP пакетыр икIи 1.600 × 1200 екIуэкI PNG
-- Два ухуэныгъэ зиIэ синтетизованнэ дэмо- пIалъэ, A/B къэхутэныгъэхэр икIи автоматизированнэ DSP/экспорт тестхэр
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
+-  ⁇ Pure sample-level JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
+-  ⁇ ⁇ ⁇: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+-  ⁇ 7 formats d'exportation (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus un bundle ZIP à 4 niveaux et une comparaison PNG 1600×1200
+-  ⁇ Two built-in synthesized demo tracks, A/B comparison and automated DSP/export tests
 
 ## ПIалъэ кIэщIым и щыхьэт
 
-ЗыпIалъхьэ `index.html` Chrome / Edge 120+-м, е уэбсайтым и [live demo] (https://ztolh.github.io/zaomai-studio/).
-IуэрыIуатэр уэ уи фIэщ мэхъу, ауэ ар сыт хуэдэ лъэныкъуэкIи узэрыщыгугъырщ.
-Автоматизованные тесты (Node 18+):
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ 🏻 ⁇ ♂️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼 ♂️ ⁇ ♀️ ⁇ ♀️
+ ⁇ (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Iэмалхэр
 
-Нэхъ лъэщ дыдэ браузер (Chrome / Edge 120+ ехъуэхъуащ); OGG Opus экспортыр зыбгъэдэлъщ Chromium-м и WebCodecs AudioEncoder.
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ 🔥 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
 
 ## НэхъыщIэ
 
-- Аутпутыр мащIэ дыдэу (-8 -4 LUFS) ухуауэ щытщ, нэхъри щыхьэт техъуэ музыкэм и лъэныкъуэкIэ: къызэтемыкIыу системым и гукъэкIыжхэр нэхъыбэу ебгъэрыкIуэдыжу, кIэщIрэ IэфIыпIэ зиIэ кэсплейхэм я деж.
-- Аудио дэкодирован текIуэныгъэщ текIущ щIыпIэм и меморием икIи уэрамым щызыгъэкIыжакъым.
+-  ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ 
 
 ## Лицензэ & Iуэхутхьэбзэхэр
 
-Проектым и koodэм щыIэкъым нэфIкIэ щыхьэт техъуэ IэщIагъэлI лицензэр; «ламейс»-м / LAME-м я пащхьэ къыщащтахэр LGPL-3.0 — еплъ THIRD_PARTY_NOTICES.md.
+ ⁇ see THIRD_PARTY_NOTICES.md.
 
 ---
 

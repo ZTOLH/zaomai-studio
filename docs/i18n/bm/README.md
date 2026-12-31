@@ -2,21 +2,21 @@
 
 # ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-Static, browser-only loud music generator. drop in a track, pick an intensity level, and render/export everything locally with JavaScript DSP. No backend, no uploads, no login ⁇ just open index.html. (N'ka dɔnkilidaalaw bɛ se ka bɔ yɔrɔ min na, o ye ko u bɛ se k'u yɛrɛ sɔrɔ yɔrɔ min.)
+A bɛ dɔnkilidala dɔ dilan min bɛ kuma ni kan ye, a bɛ donni kɛ ka taa yɔrɔ la, ka a ka fanga hakɛ sugandi, ani ka fɛn bɛɛ bɔ / ka o ci yan n'a ye ni JavaScript DSP ye.
 
 ## Fɛɛrɛw
 
 - Yɔrɔ naani minnu bɛ yɛlɛ: Nurubali / Super / Pro Max / Firecracker Blast, ka ɲɛsin -8.0 fo -3.5 LUFS
-- Javascript DSP misali-nifεla: EQ, diski, gεlε gεrεnnen, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness ani true-peak normalisation
-- Sigiyɔrɔ: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (a ka ca ni MB 300 ye / miniti 10)
-- Export formats 7 (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ka fara ZIP bundle 4 kan ani 1600×1200 comparison PNG
-- Synthesized demo tracks built-in, A/B comparison and automated DSP/export tests
+- JavaScript DSP misali-niwolo: EQ, diski, girinman, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness ani true-peak normalisation
+- Kunnafoni: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (a ka ca ni MB 300 ye / miniti 10)
+- 7 minɛn bɔli cogoya (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ka fara ZIP kun 4 kan ani 1600×1200 ɲɔgon na
+- Synthesized demo tracks, A/B comparison and automated DSP/export tests
 
 ## Aw bɛ aw ka baara daminɛ joona
 
-`index.html` dayɛlɛli Chrome / Edge 120+ la walima ka taa [live demo] ((https://ztolh.github.io/zaomai-studio/).
-Aw bɛ dɔnkiliw bila walima ka dɔ sugandi, aw bɛ hakɛ sugandi, k'a daminɛ, ka A/B suma ni ɲɔgɔn ye ani k'a bɔ a cogoya la.
-Jiginni kɛcogo (Node 18+):
+`index.html` dayɛlɛ Chrome / Edge 120+ la walima ka taa [live demo] ((https://ztolh.github.io/zaomai-studio/).
+Aw bɛ dɔnkiliw bila walima ka dɔ sugandi, aw bɛ hakɛ dɔ sugandi ka sɔrɔ ka daminɛ, ka A/B suma ani ka bɔ a la ni aw ka fɔmatiki ye.
+Teste automatisée (nœud 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -28,12 +28,12 @@ Browser bi tile (Chrome / Edge 120+ ka fo); OGG Opus export mako bɛ Chromium ni
 
 ## Fɛɛrɛ min bɛ fɔ
 
-- Kunfεn min bε Bɔ, o fanga ka bon (-8 fo -4 LUFS), min ka ca ni dɔnkilidalabato ye: k'a daminɛ ni sisitɛmu mankanba janya ye min ka dɔgɔ ani ka tila ka waati jan ta n'i b'i kunkolo la.
-- Audio bɛ dekodiw kɛ sisan tabolo ka hakilijigin kɔnɔ wa a ma deli ka sama.
+- Fanga bɛ ka kɛ mankanba ye (-8 fo -4 LUFS), min ka ca ni dɔnkilidaala sira kan: i bɛ daminɛ ni sisitɛmu daɲɛ hakɛ min ye a la ani i kana mɛn fonin na.
+- Audio bɛ dekodiw kɛ sisan tabolo ka hakilijigin kɔnɔ ani a ma deli ka sama.
 
 ## Lisiɛnsi ni juruw
 
-Baarakɛda kodon tɛ ni dayɛlɛli yamaruya ye; lamejs / LAME bɛ LGPL-3.0 ⁇ lajɛ THIRD_PARTY_NOTICES.md.
+Baara kɛcogo tɛ ni forobaciyɛn dayɛlɛlen ye; lamejs / LAME bɛ LGPL-3.0 ⁇ lajɛ THIRD_PARTY_NOTICES.md.
 
 ---
 

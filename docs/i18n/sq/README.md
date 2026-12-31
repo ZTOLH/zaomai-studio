@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB — Browser Loudness Blaster
+# ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-Generator i përgjithshëm i zës së shkëlqyeshme, i përfshirë në browser. Shto një trakt, zgjidh nivelin e intensitetit dhe rendero/eksporo gjithë çështjen lokalisht me JavaScript DSP. Nuk ka backend, nuk ka ngarkime, nuk ka login — vetëm hap index.html.
+Një gjenerator i muzikës me zë të lartë thjesht statik, vetëm për shfletuesin. Hidhni një këngë, zgjidhni një nivel intensiteti dhe rendëroni / eksportoni gjithçka lokalisht me JavaScript DSP. Pa backend, pa ngarkim, pa hyrje ⁇ thjesht hapni index.html.
 
 ## Karakteristikat
 
-- Katër nivela të rritura: Normal / Super / Pro Max / Firecracker Blast, që kërkojnë -8.0 deri tek -3.5 LUFS
-- DSP i përgjithshëm në nivelin e shkëndruesit: EQ, drive, hard clip, tanh saturation, bit-crush, kompresion/limitim, BS.1770-4 normalizimi i zës dhe normalizimi i vërtetë të përfundimit
-- Inputet: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maksimalisht 300 MB / 10 min)
-- 7 format ekspor: WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF, plus një paketë ZIP me 4 nivela dhe një PNG për krahasim 1600×1200
-- Dua trakt e përfshira të sintetizuar, krahasimi A/B dhe testet automatike të DSP-s së eksporimit
+- Katër nivele të përshkallëzuara: Normal / Super / Pro Max / Shpërthim Firecracker, duke synuar -8.0 deri në -3.5 LUFS
+- DSP i JavaScript-it në nivel të pastër të mostrës: EQ, disk, hard clip, tanh saturation, bit-crush, kompresim / kufizim, BS.1770-4 zhurmë dhe normalizim me kulm të vërtetë
+- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maksimumi 300 MB / 10 min)
+- 7 formate eksporti (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus një paketë ZIP me 4 nivele dhe një krahasim 1600 × 1200 PNG
+- Dy gjurmë demo të integruara, krahasim A / B dhe teste të automatizuara DSP / eksport
 
 ## Filloni shpejt
 
-Hap `index.html` në Chrome ose Edge 120+ ose shkoni në [demo i theksuar](https://ztolh.github.io/zaomai-studio/).
-Thirr një trak ose zgjidh një demo, zgjidh një nivel, kliko Start, shtyp A/B dhe eksporto në formatin e përzgjedhur.
-Teste automatike (Node 18+):
+Hapni `index.html` në Chrome / Edge 120+ ose vizitoni [demo live] ((https://ztolh.github.io/zaomai-studio/).
+Vendosni një këngë ose zgjidhni një demo, zgjidhni një nivel, klikoni Start, krahasoni A/B dhe eksportoni në formatin tuaj të zgjedhur.
+Testet e automatizuara (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Kërkesat
 
-Browser modern (Chrome / Edge 120+ i rekomanduar); eksportimi i OGG Opus nuk e kërkon Chromium me WebCodecs AudioEncoder.
+Shfletuesi modern (Rekomandohet Chrome / Edge 120+); Eksporti i OGG Opus kërkon Chromium me WebCodecs AudioEncoder.
 
 ## Notat
 
-- Outputi është i mësuar të shkëlqyer (-8 deri te përsëritje -4 LUFS), shumë më i lart se musika e zakonshme e fluturimit: filloni me nivelin e sistemit në minimum dhe evita sesione të gjatë të headphone-ve.
-- Audioja është dekoduar vetëm në memorin e tabullit të shtypur dhe as nuk u ngjall.
+- Dalja është e zotëruar me zë të lartë (-8 deri në rreth -4 LUFS), shumë mbi muzikën normale streaming: filloni me volumin e sistemit në minimum dhe shmangni seancat e gjata me kufje.
+- Audio dekodohet vetëm në kujtesën e tabelës aktuale dhe nuk ngarkohet kurrë.
 
 ## Licenca & Kredite
 
-Kodeja e projektit nuk ka licencë open-source eksplikate; komponenti i mbledhur lamejs / LAME është LGPL-3.0 – shih THIRD_PARTY_NOTICES.md.
+Kodi i projektit nuk ka një licencë të qartë me burim të hapur; lamejs / LAME është LGPL-3.0 ⁇ shih THIRD_PARTY_NOTICES.md.
 
 ---
 
