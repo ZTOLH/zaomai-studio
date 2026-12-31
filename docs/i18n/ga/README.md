@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB ⁇ Blaster Loudness Browser
+# ZAOMAI LAB — Browser Loudness Blaster
 
-Generator fuaime go hiomlán staitciúil, brabhsálaí amháin. Cuir isteach ceol, roghnaigh leibhéal dianchta, agus a dhéanamh / allmhairí go háitiúil le JavaScript DSP. Níl aon iar-chúl, gan uploads, gan logáil isteach ⁇ ach oscailt index.html.
+Fáilte agus fáilte, fáilte agus fáilte, fáilte agus fáilte. Dátaí agus fáilte ar fáilte, agus fáilte ar fáilte le JavaScript DSP. Níor tá díreach, níor tá fáilte, níor tá fáilte — tá an index.html ag iarraidh.
 
 ## Features
 
-- Ceithre leibhéal éascála: Normal / Super / Pro Max / Firecracker Blast, ag spriocdhíriú -8.0 go -3.5 LUFS
-- DSP JavaScript neamh-sampla: EQ, tiomáint, clipe crua, sáithíocht tanh, bit-crush, comhras/ teorainn, fuaime BS.1770-4 agus réasúnaíocht fíor-pico
-- Inputs: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 fhormáid allmhairithe (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), a thuilleadh ar phacáiste 4 leibhéal ZIP agus comparáid PNG 1600 × 1200
-- Tá dhá thráca taispeántais sintéiseach suite i, comparáid A/B agus tástálacha DSP / onnmhairithe uathoibrithe
+- Céad fáilte agus fáilte: Normal / Super / Pro Max / Firecracker Blast, ag iarraidh leis -8.0 i -3.5 LUFS
+- Fáilte agus fáilte, fáilte agus fáilte, fáilte agus fáilte, fáilte agus fáilte, fáilte agus fáilte, fáilte agus fáilte, fáilte agus fáilte, fáilte agus fáilte, fáilte agus fáilte, fáilte agus fáilte
+- Fáilte: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+- 7 fáilte agus fáilte (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), agus fáilte ar fáilte leis 4 fáilte ZIP agus fáilte ar fáilte leis 1600×1200
+- Dá chéad fáilte agus fáilte, A/B fáilte agus fáilte agus fáilte ar fáilte agus fáilte
 
 ## Tosaíocht Ceart
 
-Oscail `index.html` i Chrome / Edge 120+ nó tabhair cuairt ar an [deimhniú beo](https://ztolh.github.io/zaomai-studio/).
-Cuir isteach trac nó roghnaigh demo, roghnaigh leibhéal, cliceáil Start, comparáid A / B agus onnmhairí sa bhformáid a roghnaíonn tú.
-Teastálacha uathoibrithe (Nód 18+):
+Baintear `index.html` i Chrome / Edge 120+ nó baintear an [demonstráil live](https://ztolh.github.io/zaomai-studio/).
+Dáil leabhar agus baintear díreach, fós go bhfuil díreach, baintear an chuid, baintear "Start" agus comharsaigh A/B agus cunntas i mbeadh aon cheann.
+Tests áitiúil (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Requirements
 
-Brabhsálaí nua-aimseartha (Chrome / Edge 120+ molta); OGG Opus a onnmhairí éilíonn Chromium le WebCodecs AudioEncoder.
+Bhróim ar fáil (Chrome / Edge 120+ agus iad), OGG Opus agus baintear agus d'fhéadfadh leis an WebCodecs AudioEncoder i Chromium.
 
 ## Nótaí
 
-- Tá an aschur a mhaighnítear go hard (-8 go thart ar -4 LUFS), i bhfad níos airde ná ceol a sruthú: tosaigh le fuaim chórais ar a laghad agus seachnóidh séachtaí headphone fada.
-- Déacódtar fuaime ach i gcuimhne an tábla reatha agus ní uaslódáiltear riamh.
+- Tá an t-úd árthar agus (i gceart -8 i mbeadh -4 LUFS), ina bhí ann an t-úd aon chomh maith ar fáil: baintear an t-úd aon cheann agus baintear na h-úd ar fáil.
+- Tá an t-úd cunntas i nGael agus d'fhéadfadh leis an t-úd aon cheann agus d'fhéadfadh leis an t-úd aon cheann.
 
 ## Ceadúnas & Creidtí
 
-Níl ceadúnas oscailte ar bith ag cód an tionscadail; tá lamejs / LAME bundled LGPL-3.0 ⁇ féach THIRD_PARTY_NOTICES.md.
+Tá an scéal na h-úd agus ar fáil; tá an lamejs / LAME i gceart agus LGPL-3.0 – baintear an THIRD_PARTY_NOTICES.md.
 
 ---
 
