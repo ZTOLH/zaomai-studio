@@ -2,21 +2,21 @@
 
 # ZAOMAI LAB — Browser Loudness Blaster
 
-Genyen pur siyèt, pou yon navigatòr ak mwen mwen genyen. Pase yon kòt, pase nivo intensite, ak genyen/ekspòt tout lokal ak JavaScript DSP. Pase backend, pase upload, pase login — tout ouvri index.html.
+Yon dèlko mizik piman estatik, navigatè sèlman byen fò. Mete yon tras, chwazi yon nivo entansite, epi rann/ekspòte tout bagay lokalman ak JavaScript DSP. Pa gen backend, pa gen uploads, pa gen okenn login - jis louvri index.html.
 
 ## Karakteristik
 
-- Pèmèt kote: Normal / Super / Pro Max / Firecracker Blast, pou -8.0 ak -3.5 LUFS
-- DSP pur nivo ekòm: EQ, drive, hard clip, tanh saturation, bit-crush, kompresyon/limitasyon, BS.1770-4 ak normalizasyon lèv lèv
-- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 formate ekspòt (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plis yon bòt ZIP ak nivo 4 ak yon PNG kote 1600×1200
-- De demo kòt genyen, kote A/B, kote test automatik DSP/ekspòt
+- Kat nivo eskalade: Nòmal / Super / Pro Max / Firecracker Blast, vize -8.0 a -3.5 LUFS
+- Pi bon kalite echantiyon-nivo JavaScript DSP: EQ, kondwi, clip difisil, tanh saturation, bit-kraze, konpresyon/limitasyon, BS.1770-4 loudness ak nòmalizasyon vre-pik
+- Antre: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+- 7 fòma ekspòtasyon (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plis yon pake ZIP 4-nivo ak yon konparezon 1600 × 1200 PNG
+- De bati-an sentetiz tren Demo, konparezon A / B ak otomatik DSP / tès ekspòtasyon
 
 ## Kòmanse rapid
 
-Open `index.html` nan Chrome / Edge 120+ a oswa pase nan [demos akte](https://ztolh.github.io/zaomai-studio/).
-Pèmèt yon trak a oswa chwazi yon demo, chwazi yon nivo, klike Start, kompare A/B ak eksport nan format ki te chwazi.
-Test otomatis (Node 18+):
+Louvri `index.html` nan Chrome / Edge 120+ oswa vizite [Demo ap viv la] (https://ztolh.github.io/zaomai-studio/).
+Depoze yon tras oswa chwazi yon Demo, chwazi yon nivo, klike sou Kòmanse, konpare A/B ak ekspòtasyon nan fòma ou chwazi a.
+Tès otomatik (nœud 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Rechèch
 
-Browser modèn (Chrome / Edge 120+ rekomandye); eksport OGG Opus te pèmèt kote Chromium ak WebCodecs AudioEncoder.
+Navigatè modèn (Chrome / Edge 120+ rekòmande); Ekspòtasyon OGG Opus mande pou Chromium ak WebCodecs AudioEncoder.
 
 ## Nòt
 
-- Output te kote fèt lè (–8 ak pase –4 LUFS), plis kote muzik stremlin: deyèl volume sistèm nan minimum ak evite seans long ak headphone.
-- Audio te dekòde sou mèm mèt nan tab a ak jamèt pase lè upload.
+- Sòti a metrize byen fò (-8 a apeprè -4 LUFS), byen lwen pi wo pase mizik difizyon nòmal: kòmanse ak volim sistèm nan minimòm epi evite sesyon kask long.
+- Odyo dekode sèlman nan memwa tab aktyèl la epi li pa janm telechaje.
 
 ## Lisans & Kredi
 
-Kode proyek te pa kote lisans ouvert; lamejs / LAME ki fèt an kote LGPL-3.0 — vèye THIRD_PARTY_NOTICES.md.
+Kòd pwojè pa gen okenn lisans eksplisit sous louvri; pake lamejs / LAME se LGPL-3.0 — gade THIRD_PARTY_NOTICES.md.
 
 ---
 

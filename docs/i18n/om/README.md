@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB — Browser Loudness Blaster
+# ZAOMAI LAB — Dabalataan
 
-Afaan oo dhaan leedhni, browser-only loud music generator. Dhaan leedhni track, kala intensity level, iyo render/export guud in JavaScript DSP. Laa backend, laa uploads, laa login — jira index.html.
+Jireenya muuzikaa saffisaan, fuula-baraa'aa qofatu. Dabaltee garagalchiiftuu, tarree cimaa fi hamma tokko bakkaatti fayyadamee/bakkatti baasuu kan danda'e JavaScript DSP. Backend hin jiru, akkasii hin jiru - index.html yoo fudhanne.
 
 ## Fakkii
 
-- 4 waaqo kala: Normal / Super / Pro Max / Firecracker Blast, waxaad ugu -8.0 tu -3.5 LUFS
-- Pure sample-level JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness iyo true-peak normalization
-- Inputs: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 export formats (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus a 4-level ZIP bundle iyo 1600×1200 comparison PNG
-- Two built-in synthesized demo tracks, A/B comparison iyo automated DSP/export tests
+- Daandiin 4: Sagantaa/Supper/Pro Max/Firecracker Blast, yoo itti fufe -8.0 fi -3.5 LUFS
+- DSP-JavaScript sammuu-leeyilaa: EQ, dirqii, klippi harki, tanh saturation, bit-crush, compressing/limiting, BS.1770-4 loudness fi normalization true-peak
+- Ingiiti: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+- 7 furmaata dhoofinna (WAV 16/24 / 32f, MP3, FLAC, OGG Opus, AIFF), plus a 4-leeve ZIP bundle fi 1.600 × 1200 qabqabatee PNG
+- Dhiibbaawwan demo synthesized, A/B comparaison fi DSP / eksport automtize
 
 ## Bituu Fuulaa
 
-`index.html` oo dhaan kanaa Chrome / Edge 120+ oo kalaan [live demo](https://ztolh.github.io/zaomai-studio/).
-Dhaan kanaa kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan kalaan kalaan, kalaan
-Dhiyaa dhaan (Node 18+):
+`index.html` keessatti furtuu Chrome / Edge 120+ ykn bobbaa [live demo] (https://ztolh.github.io/zaomai-studio/).
+Daangeffachuu fi galchuu fuula ykn xuquu demoo, saffisaa tokko xuqu, daangeeffachuu, A/B walqabatee fi bakkisuu furmaata barbaadde keessatti.
+Jijjiiramni awtomatikaa (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Filannoo
 
-Modern browser (Chrome / Edge 120+ kanaa); OGG Opus export ka midhaa Chromium oo ina kala WebCodecs AudioEncoder.
+Barruuwwan haaraa (Chrome / Edge 120+ itti gaafatama); OGG Opus dhoofinni Chromium waliin WebCodecs AudioEncoder akka qabu gaafata.
 
 ## Xiqqaa
 
-- Oromoo yaadni kanaa kalaan kuwaan (-8 oo kanaa -4 LUFS), kalaan kanaa kalaan kuwaan kuwaan kalaan: kalaan kuwaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan
-- Audio waxa dhaan ku qor waxaad ku dhaan in ku dhaan oo dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in ku dhaan in
+- Output kun kan jabaa ta'e (-8 to about -4 LUFS), karoorfame gara fuundurattii: biqiltuu sistiimii fi seansiwwan headphones dheeraaf hin gatiin.
+- Oduu kan diikodee'amu tabbaa kunniin qofa yoo ta'e malee hin argee.
 
 ## Liiziinii fi Bu'aawwan
 
-Project code waxaad ku jirii kalaan oo laa kuu dhaan; lamejs / LAME waxaad ku jirii LGPL-3.0 — see THIRD_PARTY_NOTICES.md.
+Koodii hojiirra oolchuu tokkollee liiziinii-soorii-abbooma hin qabu; lamejs / LAME bundleed waa'ee LGPL-3.0 — eega THIRD_PARTY_NOTICES.md
 
 ---
 

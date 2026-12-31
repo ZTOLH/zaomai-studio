@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB — Browser Loudness Blaster
+# I-ZAOMAI LAB — I-Blaster Loudness Blaster
 
-Ukwenza kwa mabu ya kusuka, kwenza kwa kwenza kwa kwenza kwa kwenza kwa kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza kwenza
+Ijeneretha yomculo enezwi eliphezulu emile, esiphequluli kuphela. Yehlisa ithrekhi, khetha izinga lokuqina, bese unikezela/uthekelisa yonke into endaweni nge-JavaScript DSP. Akukho okungemuva, akukho okulayishiwe, akukho kungena ngemvume — vele uvule index.html.
 
 ## Izici
 
-- Ilanga lomhla: Normal / Super / Pro Max / Firecracker Blast, amalisa -8.0 ku -3.5 LUFS
-- DSP ya JavaScript ya mabopela: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness, and true-peak normalization
-- Ikhaya: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 izilwini yango (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus a 4-level ZIP bundle and a 1600×1200 comparison PNG
-- Ukwenza kweni umthi wokwenza, umthi wokwenza kweni A/B, kwesibili kweni DSP/izinye kweni ukuze kwenza kweni umthi wokwenza
+- Amazinga amane akhuphukayo: Okujwayelekile / Super / Pro Max / Ukuqhuma kwe-Firecracker, okubhekiswe ku -8.0 kuya ku -3.5 LUFS
+- I-JavaScript DSP esezingeni lesampula: EQ, idrayivu, i-hard clip, ukusuthiswa kwe-tanh, ukuchotshozwa kwamabhithi, ukucindezela / ukukhawulela, i-BS.1770-4 ukuphakama komsindo nokujwayelekile okuyiqiniso
+- Okufakiwe: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (okungenani 300 MB / 10 amaminithi)
+- Amafomethi wokuthekelisa ayi-7 (i-WAV 16/24/32f, i-MP3, i-FLAC, i-OGG Opus, i-AIFF), kanye neqoqo le-ZIP elinamazinga ama-4 ne-1600 × 1200 ukuqhathanisa i-PNG
+- Izingoma ezimbili ezihlanganisiwe ze-demo, ukuqhathanisa kwe-A / B kanye nokuhlolwa okuzenzakalelayo kwe-DSP / ukuthekelisa
 
 ## Qala Ngokushesha
 
-Ubuka `index.html` andlala Chrome / Edge 120+ or wana [live demo](https://ztolh.github.io/zaomai-studio/)
-Wana ukuthi kwenziwe, amalisa demo, amalisa level, amakheka "Start", amakhoza A/B, amagcwa kwenziwe kakhulu
-Umsahlali wokuphela (Node 18+):
+Vula i-`index.html` ku-Chrome / Edge 120+ noma uvakashele [idemo bukhoma] ((https://ztolh.github.io/zaomai-studio/).
+Faka ithrekhi noma ukhethe i-demo, khetha izinga, chofoza u-Qala, qhathanisa A/B bese uthumela ngefomethi oyikhethile.
+Ukuhlolwa okuzenzakalelayo (iNode 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Izidingo
 
-Umlangeni wokuphela (Chrome / Edge 120+ kwenziwe); OGG Opus amalisa amakheka kakhulu kwenziwe kakhulu kwenziwe kakhulu kwenziwe kakhulu
+Isiphequluli sesimanje (Kunconywa i-Chrome / Edge 120+); ukuthekelisa i-OGG Opus kudinga i-Chromium ene-WebCodecs AudioEncoder.
 
 ## Amanothi
 
-- Ukuthi amalisa amanzi kwenziwe (-8 kwenziwe -4 LUFS), kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu kakhulu
-- Ukwenza kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela kweni umthi wokuphela k
+- Umsindo wokukhipha ulawulwa kakhulu (-8 kuya cishe ku-4 LUFS), ungaphezulu kakhulu komculo ojwayelekile wokusakaza: qala ngevolumu yohlelo okungenani futhi ugweme izikhathi ezinde zamahedfoni.
+- Umsindo uhunyushwa kuphela enkumbulweni yethebhu yamanje futhi ungalokothi ulayishwe.
 
 ## Amalayisense Nezikweletu
 
-Ukwenza kodwa kakhulu kwenza kwenza kakhulu; kwenza lamejs / LAME ina LGLP-3.0 — amaliza THIRD_PARTY_NOTICES.md.
+Ikhodi yephrojekthi ayinayo ilayisense yomthombo ovulekile ecacile; i-bundled lamejs / I-LAME i-LGPL-3.0 — bona i-THIRD_PARTY_NOTICES.md.
 
 ---
 

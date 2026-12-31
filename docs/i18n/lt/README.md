@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB — Browser Loudness Blaster
+# ZAOMAI LAB – naršyklės garsumo pūtiklis
 
-Visiškai statinis, tik naršyklėje naudojamas garsų generavimas. Įdėkite kūrinį, pasirinkite intensyvumą ir viską lokaliai su JavaScript DSP atvaizduokite/eksportuokite. Be serverio, be įkėlimo, be prisijungimo – tik atidarykite index.html.
+Grynai statinis, tik naršyklei skirtas garsios muzikos generatorius. Įtraukite takelį, pasirinkite intensyvumo lygį ir atvaizduokite / eksportuokite viską vietoje naudodami „JavaScript“ DSP. Jokios užpakalinės programos, jokių įkėlimų, jokio prisijungimo – tiesiog atidarykite index.html.
 
 ## Įvairūs požymiai
 
-- Keturi kylačiai lygių: Normal / Super / Pro Max / Firecracker Blast, nustatant -8.0 iki -3.5 LUFS
-- Visiškai pavyzdžio lygio JavaScript DSP: EQ, drive, stipri klipavimas, tanh pasirinkimas, bit-crush, kompresija/limitavimas, BS.1770-4 garsų ir tikrojo didžiausio vėrinimo normalizacija
-- Įvestys: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maks. 300 MB / 10 min)
-- 7 eksportavimo formatų (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus 4 lygių ZIP paketas ir 1600×1200 porinio palyginimo PNG
-- Du įsivaizduoti sintezuoti demo kūriniai, A/B palyginimas ir automatinė DSP/eksportavimo testai
+- Keturi didėjantys lygiai: normalus / „Super“ / „Pro Max“ / „Firecracker Blast“, taikomas nuo -8,0 iki -3,5 LUFS
+- Gryno pavyzdžio lygio JavaScript DSP: ekvalaizeris, diskas, standusis įrašas, tanh sodrumas, bitų suspaudimas, suspaudimas / ribojimas, BS.1770-4 garsumas ir tikrojo maksimumo normalizavimas
+- Įvestys: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maks. 300 MB / 10 min.)
+- 7 eksporto formatai (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), taip pat 4 lygių ZIP paketas ir 1600 × 1200 palyginimo PNG
+- Du integruoti sintezuoti demonstraciniai takeliai, A/B palyginimas ir automatizuoti DSP/eksporto testai
 
 ## Greitas pradžia
 
-Atidaryk `index.html` naršyklėje Chrome / Edge 120+ arba apsilankyk [gyvą demonstraciją](https://ztolh.github.io/zaomai-studio/).
-Įdėk tracką ar pasirinkk demo, pasirinkk lygį, spausk „Pradėti“, palygink A/B ir eksportuok į tavo pasirinktą formatą.
-Automatiniai testai (Node 18+):
+Atidarykite `index.html` naršyklėje „Chrome“ / „Edge 120+“ arba apsilankykite [tiesioginėje demonstracijoje] (https://ztolh.github.io/zaomai-studio/).
+Įjunkite takelį arba pasirinkite demonstracinę versiją, pasirinkite lygį, spustelėkite Pradėti, palyginkite A/B ir eksportuokite pasirinktu formatu.
+Automatiniai testai (18+ mazgas):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Reikalavimas
 
-Modernus naršyklės (Chrome / Edge 120+ rekomenduojama); OGG Opus eksportas reikalauja Chromium su WebCodecs AudioEncoder.
+Šiuolaikinė naršyklė (rekomenduojama Chrome / Edge 120+); OGG Opus eksportavimui reikalingas Chromium su WebCodecs AudioEncoder.
 
 ## Pastabos
 
-- Išvojimas yra švelnintas garsiai (-8 iki apie -4 LUFS), daug didesnis nei įprastas žaidimo garsas: pradėk su sistemos garso lygiu minimaliu ir vengk longų ausų sesijų.
-- Garsas dekoduojamas tik esamame lange ir niekada neįkeliamas.
+- Išvestis valdoma garsiai (nuo -8 iki maždaug -4 LUFS), daug daugiau nei įprastai transliuojama muzika: pradėkite nuo minimalaus sistemos garsumo ir venkite ilgų ausinių seansų.
+- Garsas iššifruojamas tik dabartinio skirtuko atmintyje ir niekada neįkeliamas.
 
 ## Licencijos ir kreditai
 
-Projektų kodas nėra aiškiai atidarytas open-source licencija; įsiklausymo modulis / LAME yra LGPL-3.0 – žiūrėk THIRD_PARTY_NOTICES.md.
+Projekto kodas neturi aiškios atvirojo kodo licencijos; lamejs / LAME yra LGPL-3.0 – žr. THIRD_PARTY_NOTICES.md.
 
 ---
 

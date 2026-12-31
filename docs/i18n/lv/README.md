@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB — Browser Loudness Blaster
+# ZAOMAI LAB — pārlūkprogrammas skaļuma blasteris
 
-Vispārīgi statisks, tīkla tikai zvēņu generatoris. Ielādējiet traktu, izvēlieties intensitātes līmeni un visu izveidojiet/exportējiet vietēji ar JavaScript DSP. Nav backend, nav augšupielādējumu, nav pieteikuma — tikai atvērt index.html.
+Tīri statisks, tikai pārlūkprogrammai paredzēts skaļas mūzikas ģenerators. Ieslēdziet ierakstu, izvēlieties intensitātes līmeni un atveidojiet/eksportējiet visu lokāli, izmantojot JavaScript DSP. Nav aizmugursistēmas, nav augšupielādes, nav pieteikšanās — vienkārši atveriet index.html.
 
 ## Īpaši
 
-- Četri pieaugoši līmeņi: Normāls / Super / Pro Max / Firecracker Blast, mērījot -8,0 līdz -3,5 LUFS
-- Puro sampļu līmenis JavaScript DSP: EQ, drive, siltuma klips, tanh saturācija, bit-crush, kompresija/limitēšana, BS.1770-4 zvēņu normalizācija un patiesais augšējais normālizācijas normālizācija
-- Ievades: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maksimāli 300 MB / 10 min)
-- 7 eksporta formāti (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus 4 līmeņu ZIP pakets un 1600×1200 salīdzinājuma PNG
-- Divi iekļautie sintezētie demonstrācijas trakti, A/B salīdzinājums un automātizēts DSP/eksporta testējums
+- Četri pieaugošie līmeņi: Normal / Super / Pro Max / Firecracker Blast, mērķauditorijas atlase no -8,0 līdz -3,5 LUFS
+- Tīrs izlases līmeņa JavaScript DSP: EQ, diskdzinis, cietais klips, tanh piesātinājums, bitu saspiešana, saspiešana/ierobežošana, BS.1770-4 skaļums un patiesā maksimuma normalizācija
+- Ieejas: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maks. 300 MB / 10 min)
+- 7 eksporta formāti (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), kā arī 4 līmeņu ZIP komplekts un 1600 × 1200 salīdzināšanas PNG
+- Divi iebūvēti sintezēti demonstrācijas ieraksti, A/B salīdzinājums un automatizēti DSP/eksporta testi
 
 ## Spiediet ātri
 
-Ielādēt `index.html` Chrome vai Edge 120+ vai apmeklēt [live demo](https://ztolh.github.io/zaomai-studio/).
-Ielādēt trākumu vai izvēlēties demonstrāciju, izvēlēties līmeni, noklikšķināt "Start", salīdzināt A/B un eksportēt savā izvēlētajā formātā.
-Automatizēti testi (Node 18+):
+Atveriet `index.html` pārlūkprogrammā Chrome/Edge 120+ vai apmeklējiet [tiešraides demonstrāciju] (https://ztolh.github.io/zaomai-studio/).
+Atlaidiet ierakstu vai izvēlieties demonstrāciju, izvēlieties līmeni, noklikšķiniet uz Sākt, salīdziniet A/B un eksportējiet izvēlētajā formātā.
+Automātiskie testi (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Prasības
 
-Moderns brīvās lietošanas (Chrome / Edge 120+ ieteicams); OGG Opus eksports nepieciešams Chromium ar WebCodecs AudioEncoder.
+Moderna pārlūkprogramma (ieteicams Chrome / Edge 120+); OGG Opus eksportēšanai nepieciešams Chromium ar WebCodecs AudioEncoder.
 
 ## Piezīmes
 
-- Izvade ir konservēta izklausība (-8 līdz aptuveni -4 LUFS), ļoti augstāka par normālu strādājošo mūzikas izklausību: sākumā iestatiet sistēmas sonoru līmeni uz minimālu un izvairieties no ilgstošiem ausīm.
-- Audio tiek dekodēts tikai pašā taba atmiņā un nekad neizsaku.
+- Izvade tiek apgūta skaļi (no -8 līdz aptuveni -4 LUFS), daudz pārsniedzot parasto mūzikas straumēšanu: sāciet ar minimālu sistēmas skaļumu un izvairieties no ilgstošām austiņu sesijām.
+- Audio tiek dekodēts tikai pašreizējās cilnes atmiņā un nekad netiek augšupielādēts.
 
 ## Licences & Kredīti
 
-Projekta kods nav skaidrots atvieglojuma licencējums; iepakotais lamejs / LAME ir LGPL-3.0 — skatīt THIRD_PARTY_NOTICES.md.
+Projekta kodam nav skaidras atvērtā pirmkoda licences; komplektā iekļautais lamejs / LAME ir LGPL-3.0 — skatiet THIRD_PARTY_NOTICES.md.
 
 ---
 

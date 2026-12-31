@@ -14,7 +14,7 @@ A purely static, browser-only loud music generator. Drop in a track, pick an int
 
 ## Хоhн-хаҗа
 
-120+ or visit the [live demo](https://ztolh.github.io/zaomai-studio/).
+12 `index.html` 0+ or visit the [live dem https://ztolh.github.io/zaomai-studio/ o]().
 1980-гч җилин ноотн сарин 25-д, эннь « The Beatles' Greatest Hits: Acoustic/Vocal Mixtape » гидг альбомиг дута.
 Автоматическ тест (Node 18+):
 ```bash

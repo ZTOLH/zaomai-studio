@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB — Browser Loudness Blaster
+# ZAOMAI LAB - Qarraxa Codka Badbaadiyaha
 
-Loud music generator kuwa waxaad ku 7eeyo, waa inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7eeyo inaad ku 7e
+Soo-saare muusig qaylo leh oo kaliya oo taagan, browser-kaliya. Ku rid jidka, dooro heerka xoogga, oo ku soo bixi/ku dhoofi wax kasta gudaha gudaha JavaScript DSP. Ma jiro gadaal, majiro wax la soo geliyo, majiro gelid - kaliya fur index.html.
 
 ## Muuqaalada
 
-- Kuu 4 baadka waxaad ku jirii: Waaqaa / Super / Pro Max / Firecracker Blast, waxaad ku jirii -8.0 go -3.5 LUFS
-- Dsp ka mid 3aalo JavaScript: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness iyo true-peak normalization
-- Kala: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 kalaadka waaqaa (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), kuwa 4-cuudka ZIP oo jiraan iyo 1600×1200 comparison PNG
-- Dhubaadka waa inaad aad ku 3aadiy, A/B waxaad ku 3aadiy, iyo testi ka 3aadiyka DSP/ka 3aadiyka export
+- Afar heer oo sii kordhaya: Caadi / Super / Pro Max / Firecracker Blast, bartilmaameed -8.0 ilaa -3.5 LUFS
+- Javascript DSP heerka tusaalaha ah: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 dhawaaqa sare iyo caadiyeynta ugu sarreysa
+- Waxyaabaha la soo geliyo: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (ugu badnaan 300 MB / 10 daqiiqo)
+- 7 qaabab dhoofinta (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), oo lagu daray xirmo ZIP ah oo 4 heer leh iyo isbarbardhigga 1600 × 1200 PNG
+- Laba waddo oo demo ah oo la dhisay, isbarbardhigga A / B iyo tijaabooyinka DSP / dhoofinta otomaatiga ah
 
 ## Bilowga degdegga ah
 
-Oo `index.html` waxaad ku dhexaarka in Chrome oo Edge 120+ oo kuu dhexaarka [https://ztolh.github.io/zaomai-studio/](https://ztolh.github.io/zaomai-studio/).
-Dhexaarka la xan, ugu yaadka demo, qofa la xan, kala "Start", waa dhammaa A/B, oo ku jiru in ka 3aadka.
-Teykariyada (Node 18+):
+Fur `index.html` ee Chrome / Edge 120+ ama booqo [demo nool] ((https://ztolh.github.io/zaomai-studio/).
+Ku rid track ama dooro demo ah, dooran heerka, riix Start, isbarbardhig A / B iyo dhoofinta qaab aad dooratay.
+Tijaabooyin otomaatig ah (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Shuruudaha
 
-Dhexaarka guud (Chrome / Edge 120+ waxaad ku dhexaarka); OGG Opus waxaad ku dhexaarka kuu dhexaarka in Chromium oo WebCodecs AudioEncoder.
+Browser casri ah (Chrome / Edge 120+ ayaa lagula talinayaa); dhoofinta OGG Opus waxay u baahan tahay Chromium oo leh WebCodecs AudioEncoder.
 
 ## Xogta
 
-- Waa 3aadka la xan, -8 ka -4 LUFS, waa qorin ku 3aadka la xan: kala xan in system volume waxaad ku dhexaarka, oo kala xan in kala xan in headphone.
-- Audio waxaad ku dhexaarka in kuwaan la xan, oo waxaad ku dhexaarka in ka 3aadka.
+- Soo-saarku waa mid aad u sarreeya (-8 ilaa qiyaastii -4 LUFS), oo aad uga sarreeya muusikada caadiga ah ee qulqulaya: ku bilow mugga nidaamka ugu yar kana fogow fadhiyada dhegeysiga dheer.
+- Codka waxaa lagu dejiyaa oo kaliya xusuusta tab-ka ee hada la isticmaalayo marna lama soo dhigin.
 
 ## Liisanka & Lacagta
 
-Qaarii qorin waxaad ku dhexaarka; lamejs / LAME waxaad ku dhexaarka in LGPL-3.0 — kuu dhexaarka in THIRD_PARTY_NOTICES.md.
+Koodhka mashruuca ma laha rukhsad furan oo cad; lamejs / LAME waa LGPL-3.0 eeg THIRD_PARTY_NOTICES.md.
 
 ---
 
