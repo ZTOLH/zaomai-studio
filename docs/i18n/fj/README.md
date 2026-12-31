@@ -2,21 +2,21 @@
 
 # ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-E dua na generator ni ivakatagi e sega ni dau vakayagataki, e dau vakayagataki ga ena browser. Vakamuria e dua na track, digia e dua na ivakatagedegede ni kaukauwa, ka vakarautaka/veilakoyaki mai na vanua vata kei na JavaScript DSP. Sega na backend, sega na uploads, sega na curu ⁇ dolava ga index.html.
+E dua na generator ni ivakatagi rogolevu, browser-ga. Lutu ena dua na salatu, digitaka e dua na ivakatagedegede ni kaukauwa, ka render/volai tani na veika kece ena vanua vata kei na JavaScript DSP. Sega ni backend, sega ni uploads, sega ni curu ⁇ dolava ga na index.html.
 
 ## iTuvatuva
 
-- Va na ivakatagedegede ni tubu: Na ivakarau / Super / Pro Max / Firecracker Blast, e inaki -8.0 ki na -3.5 LUFS
-- Na DSP ni JavaScript e na ivakatagedegede ni vakatakarakara: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
-- Na kena curu: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 na format ni veilakoyaki (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), vakaikuritaki e dua na 4 na ivakatagedegede ni ZIP kei na dua 1600×1200 comparison PNG
-- E rua na demo track ni kena vakacurumi, A/B comparison kei na DSP/export test automated
+- E va na ivakatagedegede ni tubu cake: Normal / Super / Pro Max / Firecracker Blast, targeting -8.0 to -3.5 LUFS
+- DSP ni JavaScript ena ivakatagedegede ni ivakaraitaki savasava: EQ, draiva, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
+- Na icurucuru: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (na levu duadua e 300 MB / 10 na miniti)
+- 7 na ituvatuva ni kena vakau (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), vakakina e dua na 4-level ZIP bundle kei na 1600×1200 vakatauvatani PNG
+- E rua na built-in synthesized demo tracks, A/B comparison and automated DSP/export tests
 
 ## Tekivu totolo
 
-Dolava na `index.html` ena Chrome / Edge 120+ se sikova na [live demo](https://ztolh.github.io/zaomai-studio/).
-Me biu e dua na ilakolako se digitaka e dua na demo, digia e dua na ivakatagedegede, kiliki Start, vakatauvatani A / B ka vakauta ki na nomu format digitaki.
-Na vakatovolei ni vakacuruilavo (Node 18+):
+Dolava na `index.html` ena Chrome/Edge 120+ se sikova na [live demo] ((https://ztolh.github.io/zaomai-studio/).
+Vakacuruma e dua na sere se digitaka e dua na demo, digia e dua na ivakatagedegede, kiliki Tekivu, vakatauvatana A/B ka vakauta ena nomu ituvatuva digitaki.
+Na vakatovotovo vakalivaliva (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Na ka e gadrevi
 
-Na dauvakadewa ni gauna oqo (Crom / Edge 120+ e tukuni); na kena vakau mai na OGG Opus e gadrevi kina na Chromium kei na WebCodecs AudioEncoder.
+Na barausa ni gauna oqo (Chrome/Edge 120+ e vakatututaki); OGG Opus export requires Chromium with WebCodecs AudioEncoder.
 
 ## iVakamacala
 
-- Na kena icurucuru e dau rogolevu (-8 ina -4 na LUFS), e sivia sara ga na ivakatagi e dau veitaratara voli: tekivu ena levu ni domo ni ivakarau qai kua ni taura na gauna balavu me rogoci kina na vakarorogo.
-- E dau volai ga ena kena iwiliwili na rorogo ni vosa ena gauna qo, qai sega ni vakau.
+- Na icavacava e lewa na domolevu (-8 me baleta -4 LUFS), yawa cake mai na ivakatagedegede ni ivakatagi vakawasoma: tekivu ena kena levu duadua na ivakarau ni gacagaca ka levea na gauna balavu ni headphone.
+- Na rorogo e decoded ga ena vakanananu ni tab ena gauna oqo ka sega ni uploaded.
 
 ## Laivani & iTaukei
 
-E sega ni dua na laiseni ni dola-vuqa e tu kina na code ni porokaramu; na lamejs / LAME e tiko ena LGPL-3.0 ⁇ raica na THIRD_PARTY_NOTICES.md.
+Na nabavuni ni cakacaka e sega ni dua na laiseni dolava-ivakadewa; bundled lamejs / LAME sa LGPL-3.0 ⁇ raica na THIRD_PARTY_NOTICES.md.
 
 ---
 

@@ -2,21 +2,21 @@
 
 #  ⁇ Browser Loudness Blaster
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ ️ ⁇ 🔥 ⁇ ️ ⁇ 💪 ⁇ ️ ⁇ ⁇ ️ ⁇ ⁇ ️ ⁇ 
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ ️ ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ ️ ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼
 
 ## Carattiristichi
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ ️ ⁇ ♀️ ⁇ 🇪 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
 -  ⁇ Pure sample-level JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
--  ⁇ ⁇ ⁇: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
--  ⁇ 7 formats d'exportation (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus un bundle ZIP à 4 niveaux et une comparaison PNG 1600×1200
+-  ⁇ Inputs: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+-  ⁇ 7 export formats (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus a 4-level ZIP bundle and a 1600×1200 comparison PNG
 -  ⁇ Two built-in synthesized demo tracks, A/B comparison and automated DSP/export tests
 
 ## Avviu rapidu
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ 🏻 ⁇ ♂️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼 ♂️ ⁇ ♀️ ⁇ ♀️
- ⁇ (Node 18+):
+ ⁇ Open `index.html` in Chrome / Edge 120+ or visit the [live demo]{\displaystyle \mathrm {ZTP} 0Z} }
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ ♂️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼 ♂️ ⁇ ♀️
+ ⁇ Tests Automated (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,12 +24,12 @@ node test/export.test.cjs
 
 ## Riquisiti
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ 🔥 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+ ⁇ ️ Moderne browser (Chrome / Edge 120+ recommended); OGG Opus export requires Chromium with WebCodecs AudioEncoder.
 
 ## Note
 
--  ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ ♀️ ⁇ 🏼 ♂️ ⁇ 🏼
+-  ⁇ Audio is decoded only in the current tab's memory and never uploaded. ⁇ ⁇ ⁇ 
 
 ## Licenza e crediti
 
