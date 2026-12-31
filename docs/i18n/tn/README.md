@@ -2,20 +2,20 @@
 
 # ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-Ke sethala sa mmino se se nang le modumo o montsi, se se dirang gore go nne thata go bala mo browser. Tsaya pina, tlhopha maemo a maatla, mme o dirise/rekisetsa sengwe le sengwe kwa lefelong la gago ka JavaScript DSP. Ga go na bogodimo jwa morago, ga go na ditsenngwateng, ga go tsenelelo ⁇ bula index.html fela.
+Motlhagisi wa mmino o o kwa godimo o o sa fetogeng, wa sebadi fela. Tsenya pina, tlhopha seelo sa maatla, mme o dire/tlosa sengwe le sengwe mo gae ka JavaScript DSP. Ga go na backend, ga go na uploads, ga go ikwadise ⁇ bula fela index.html.
 
 ## Dikarolo
 
-- Dipalo tse nnè tsa go tlhatloga: Normal / Super / Pro Max / Firecracker Blast, e lebile -8.0 go ya go -3.5 LUFS
-- DSP ya JavaScript e e phepa ya maemo a sampole: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness le true peak normalization
+- Maemo a mane a a tlhatlogang: Normal / Super / Pro Max / Firecracker Blast, e lebile -8.0 go ya go -3.5 LUFS
+- Pure sample-level JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
 - Ditsenngwateng: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- Mekgwa e le supa ya go romela kwa ntle (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), go tlaleletsa mo sephuthelwaneng sa maemo a le manè sa ZIP le PNG ya tshwantshanyo ya 1600×1200
-- Ditsela tse pedi tsa go bontsha tse di dirilweng ka thulaganyo, papiso ya A/B le diteko tsa DSP/kgwebo e e itiretsweng
+- Diforomo tsa thomelontle di le 7 (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), mmogo le sephuthelwana sa ZIP sa maemo a le 4 le papiso ya 1600×1200 PNG
+- Dikarolo di le pedi tse di ageletsweng mo ditseleng tsa pontsho, tshwantshanyo ya A/B le diteko tse di itiretsweng tsa DSP/tlhagiso
 
 ## Simolola ka Bonako
 
-Bula `index.html` mo Chrome / Edge 120+ kgotsa etela [demo e e tshelang](https://ztolh.github.io/zaomai-studio/).
-Tsenya pina kgotsa tlhopha demo, tlhopha maemo, tobetsa Start, bapisa A/B le go romela kwa ntle ka mokgwa o o o tlhophileng.
+Bula `index.html` mo Chrome/Edge 120+ kgotsa etela [live demo]{https://ztolh.github.io/zaomai-studio/}.
+Tsenya pina kgotsa tlhopha pontsho, tlhopha seemo, tobetsa Start, bapisa A/B mme o romele ka tsela e o e tlhophileng.
 Diteko tse di itirisang (Node 18+):
 ```bash
 node test/dsp.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Ditlhokego
 
-Sebatli sa segompieno (Chrome / Edge 120+ se a buelelwa); OGG Opus e romela kwa ntle go tlhoka Chromium le WebCodecs AudioEncoder.
+Sebatli sa segompieno (Chrome / Edge 120+ e a buelelwa); OGG Opus go romela ntle go tlhoka Chromium le WebCodecs AudioEncoder.
 
 ## Dintlha
 
-- Go ntsha ga yone go dirwa ka modumo o mogolo (-8 go ya go -4 LUFS), o o kwa godimo thata ga mmino wa go gasa o o tlwaelegileng: simolola ka modumo wa thulaganyo o o kwa tlase mme o tile ditsebe tse di telele.
-- Audio e kwalololwa fela mo mogopolong wa tab ya gone jaanong mme ga e ise e tsenngwe.
+- Modumo o kwa godimo (-8 go ya go -4 LUFS), go feta modumo wa mmino o o tlwaelegileng: simolola ka modumo o monnye mme o tile ditsebe tse di telele.
+- Modumo o kwalwa fela mo mogopolong wa tab ya jaanong mme ga o ke o tsenngwa.
 
 ## Laesense & Dikadimo
 
-Khoutu ya porojeke ga e na laesense ya motswedi o o bulegileng; lamejs / LAME e e kopaneng ke LGPL-3.0 ⁇ bona THIRD_PARTY_NOTICES.md.
+Khoutu ya porojeke ga e na laesense ya motswedi o o bulegileng; lamejs / LAME ke LGPL-3.0 ⁇ bona THIRD_PARTY_NOTICES.md.
 
 ---
 

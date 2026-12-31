@@ -2,21 +2,21 @@
 
 # ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-A purely static, Browser chete ruzha mumhanzi jenareta. Kudonhedza munhangemutange, sarudzai simba pamwero, uye render / Export zvose munzvimbo ne JavaScript DSP. No backend, hapana uploads, hapana Login ⁇ chete kuvhura index.html.
+A zvachose kunofambira mberi, Browser-chete ruzha mumhanzi jenareta. Drop mune njanji, sarudza zvikuru pamwero, uye kupa / ekisipoti zvose munharaunda pamwe JavaScript DSP. No backend, hapana uploads, hapana Login ⁇ chete kuzarura index.html.
 
 ## Zvinhu
 
-- Nhanho ina dzekuwedzera: Normal / Super / Pro Max / Firecracker Blast, yakanangana ne -8.0 kusvika ku -3.5 LUFS
-- Pure sampuli-level JavaScript DSP: EQ, dhiraivha, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness uye true peak normalization
-- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 ekisipoti zvinogona (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ndinoiitawo 4-pamwero ZIP Bhandi uye 1600×1200 kuenzanisa PNG
-- Mataki maviri akabatanidzwa-mukati ekufananidza, kuenzanisa A / B uye otomatiki DSP / ekutengesa kunze kwekuyedza
+- Nhanho ina dzinokwira: Normal / Super / Pro Max / Firecracker Blast, inotarisa -8.0 kusvika -3.5 LUFS
+- Pure sample-level JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
+- Inputs: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+- 7 ekisipoti Formats (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ndinoiitawo 4-pamwero ZIP bundle uye 1600 × 1200 enzaniso PNG
+- Two yakavakirwa-mukati synthesized Demo makwara, A / B kuenzanisa uye zvoga DSP / ekisipoti nemiedzo
 
 ## Kutanga Nokukurumidza
 
-Vhura `index.html` muChrome / Edge 120+ kana kushanyira [live demo](https://ztolh.github.io/zaomai-studio/).
-Dhonza mumutsetse kana kusarudza demo, sarudza danho, tinya Start, enzanisa A / B uye kutumira kunze muhurongwa hwaunosarudza.
-Kuedza kunoitwa zvoga (Node 18+):
+Vhura `index.html` mu Chrome / Edge 120+ kana kushanyira [live demo] ((https://ztolh.github.io/zaomai-studio/).
+Isa rwiyo kana sarudza demo, sarudza nhanho, tinya Start, enzanisa A / B uye tumira mune yako yakasarudzwa fomati.
+Kuedzwa kwakaitwa zvoga (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -28,12 +28,12 @@ Browser yemazuva ano (Chrome / Edge 120+ inokurudzirwa); OGG Opus kutumira kunod
 
 ## Mashoko
 
-- Kubudiswa kunodzidziswa zvinonzwika (-8 kusvika ku -4 LUFS), zviri pamusoro pezvinoitika zvekufambisa mimhanzi: tanga nehurongwa hwehuwandu hwehuwandu uye usapedza nguva yakareba yemahedhifoni.
-- Audio inongowanikwa chete mupfungwa yebhokisi riripo uye haisati yamboiswa.
+- Kubudiswa kunotungamirirwa kwakasimba (-8 kusvika kune -4 LUFS), kure pamusoro pemimhanzi yakajairika yekushambadzira: tanga nehuwandu hwehurongwa pazvishoma uye dzivisa zvikamu zvemahedhifoni kwenguva refu.
+- Ruzha runodzikunurwa bedzi mundangariro yetabhi yazvino uye haruna kutongotakurwa.
 
 ## Zviremera & Credits
 
-Project code haina pachena rakavhurika-source rezinesi; bundled lamejs / LAME ndiye LGPL-3.0 ⁇ ona THIRD_PARTY_NOTICES.md.
+Project code has no explicit open-source license; bundled lamejs / LAME is LGPL-3.0 ⁇ see THIRD_PARTY_NOTICES.md.
 
 ---
 

@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB ⁇ Blaster de volume do navegador
+# ZAOMAI LAB — Browser Loudness Blaster
 
-Un xerador de música só estático, só para navegador. Deixar unha pista, escoller un nivel de intensidade e render / exportar todo localmente con JavaScript DSP.
+Un xenerador puramente estático, que funciona só no navegador e produce música forte. Engade unha traxectoria, elixi un nivel de intensidade e renderiza/exporta todo localmente con JavaScript DSP. Non hai backend, non hai subidas, non hai login — só abra index.html.
 
 ## Características
 
-- Cuatro niveis de escalada: Normal / Super / Pro Max / Firecracker Blast, dirixido a -8.0 a -3.5 LUFS
-- DSP JavaScript de nivel de mostra puro: EQ, unidade, clip duro, saturación de tanh, bit-crush, compresión/limitación, alta frecuencia BS.1770-4 e normalización real de pico
-- As entradas: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (máximo 300 MB / 10 min)
-- 7 formatos de exportación (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), máis un paquete ZIP de 4 niveis e unha PNG de comparación 1600×1200
-- Dous circuítos de demostración sintéticos incorporados, comparación A/B e testes automatizados DSP/export
+- Caurte niveis escalonados: Normal / Super / Pro Max / Firecracker Blast, que atiñen -8.0 a -3.5 LUFS
+- DSP en nivel de mostra puramente en JavaScript: EQ, drive, corte duro, saturación tanh, bit-crush, compresión/limitación, normalización de intensidade BS.1770-4 e de pico real
+- Entradas: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (máximo 300 MB / 10 minutos)
+- 7 formatos de exportación (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), máis un paquete ZIP de 4 niveis e unha comparación PNG de 1600×1200
+- Dous traxectorias sintéticas incorporadas, comparación A/B e testos automatizados de DSP/exportación
 
 ## Comezo rápido
 
-Abre `index.html` en Chrome / Edge 120+ ou visita a demo en vivo.
-Deixar unha pista ou escoller unha demo, elixir un nivel, facer clic en Inicio, comparar A / B e exportar no formato que elixe.
-Ensaios automatizados (nodo 18+):
+Abre `index.html` no Chrome / Edge 120+ ou visita o [demo en directo](https://ztolh.github.io/zaomai-studio/).
+Engade unha traxectaria ou elixi un demo, escoxa un nivel, clicade "Start", compara A/B e exporta no formato que desexas.
+Testos automatizados (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Requisitos
 
-O navegador moderno (Crom / Edge 120+ recomendado); OGG Opus exportación require Chromium con WebCodecs AudioEncoder.
+Navegador moderno (Chrome / Edge 120+ recomendados); a exportación en OGG Opus requere Chromium con WebCodecs AudioEncoder.
 
 ## Notas
 
-- A saída é controlada en voz alta (-8 a aproximadamente -4 LUFS), moito por encima da música de transmisión normal: comeza co volume mínimo do sistema e evita sesións longas de auriculares.
-- O audio só se decodifica na memoria da pestaña actual e nunca se carga.
+- A saída está mesturada de forma forte (-8 a cerca de -4 LUFS), moi acima da música normal en fluxo: comeza cun volume do sistema no mínimo e evita sesiones lonas de headphones.
+- O audio só se decodifica na memoria da pestaña actual e nunca se subix.
 
 ## Licencias e créditos
 
-O código do proxecto non ten licenza de código aberto explícita; lamejs / LAME en paquete é LGPL-3.0 ⁇ ver THIRD_PARTY_NOTICES.md.
+O código do proxecto non ten licenza aberta explícita; o lamejs / LAME embutido é LGPL-3.0 — vea THIRD_PARTY_NOTICES.md.
 
 ---
 
