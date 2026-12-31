@@ -2,21 +2,21 @@
 
 # ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-Allintaq static, browser-llapi kaq hatun music generator. Huk track-ta qoy, intensidad nivelta akllay, hinaspa JavaScript DSP-wan tukuy imata lokalman renderiyay / eksportay.
+Kayqa puramente estático, browser-only hatun taki generadormi. Qhichwapi takikunata churay, intensidad nivelta akllay, hinaspataq tukuy imakunata localman JavaScript DSPwan renderiza/exporta. Mana ima backend, mana ima uploads, mana ima login ⁇ index.html kichariy.
 
 ## Imaynatan
 
-- Tawantinsuyuypi ch'uwa: Normal / Super / Pro Max / Firecracker Blast, -8.0 -3.5 LUFS
-- Pure sample-level JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limitation, BS.1770-4 loudness and true-peak normalization
+- Tawantin escalando nivel: Normal / Super / Pro Max / Firecracker Explosion, -8.0 to -3.5 LUFS
+- JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
 - Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 export format (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), 4 nivel ZIP paktawan 1600×1200 comparador PNG
-- Iskay simita rikuchinapaq, A/B nisqata kikinchaypaq, DSP/export nisqa testakunata automatinankupaq
+- 7 formatos de exportación (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), aswanqa 4 nivel ZIP paquete y 1600×1200 comparación PNG
+- Iskay synthesized demo tracks, A/B comparison y automated DSP/export tests
 
 ## Imaynatataq qallariy
 
-`index.html`-ta Chrome / Edge 120+ nisqawan kichariy, chayri [live demo] zTP0Z nisqaman ripun.
-Huk pukllaqpi willay, otaq demo-ta akllay, huk nivelta ajllay, Start-ta klika, A/B comparasqata qhawariy, chaymanta export-ta akllasqayki formato-pi.
-Imaykunapas:
+`index.html`-ta Chrome/Edge 120+ nisqapi kicharichiy, icha [live demo] (https://ztolh.github.io/zaomai-studio/) nisqaman ripuy.
+Qhichwa simiman yaykunaykipaqqa, kaypi qhaway: {{SITENAME}}
+Automatizada prueba (nodo 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Imaynanchus
 
-Kunan tiempopi navegador (Chrome / Edge 120+ nisqa) OGG Opus export nisqaqa Chromium nisqapaqmi yanapawanchik.
+Moderno browser (Chrome / Edge 120+ recomendado); OGG Opus export nisqaqa Chromium nisqapi WebCodecs AudioEncoder nisqawan tiyan.
 
 ## Qelqasqa
 
-- Chaypiqa, chaymantapacha q'uchunchu.
-- Audioqa kay tabpi kaq memoriapi rikusqallanmi, manañam upallaykuchu.
+- Runakunapa uyarisqanqa ancha hatunmi (-8 - 4 LUFS), chaymi aswanta musuq takiymanta uyarikun: qallariypi, k'iti siminwan qallarina, mana unayta uyarikunaykipaq.
+- Audio nisqaqa kunan p'anqap memoria-nintinpi qelqasqa, manataq jayk'aqpas apaykachakunchu.
 
 ## Licenciakuna & Creditos
 
-Project codeqa manam imapas mana allinchu, chaymi LAME / lamejs nisqa LGPL-3.0 nisqaqa.
+Proyecto nisqapiqa manan kanchu licencia de código abierto; lamejs / LAME nisqaqa LGPL-3.0 ⁇ qhaway THIRD_PARTY_NOTICES.md.
 
 ---
 
