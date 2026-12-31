@@ -2,21 +2,21 @@
 
 # ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-O se afi musika leotele, e na o le browser. Tuʻu i totonu se ala, filifili se tulaga malosi, ma faʻaali / auina atu mea uma i le lotoifale ma JavaScript DSP. Leai se tua-i tua, leai ni uploads, leai login ⁇ tatala index.html.
+O se mama static, browser-na leotele musika afi. Faapau i totonu o se ala, filifili se tulaga malosi, ma tuuina / auina atu i fafo mea uma i le lotoifale ma DSP JavaScript. E leai se backend, e leai uploads, e leai se login ⁇ na tatala index.html.
 
 ## Vaega
 
-- Fa tulaga faateleina: Tulaga masani / Super / Pro Max / Firecracker Blast, aiming -8.0 i le -3.5 LUFS
-- Faʻamamaina o le JavaScript DSP i le tulaga faʻataʻitaʻiga: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true peak normalization
-- Faʻamatalaga: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (faʻateleina 300 MB / 10 min)
-- 7 faatulagaga auina atu i fafo (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), faaopoopo se pusa ZIP 4-tulaga ma se PNG faatusatusaga 1600 × 1200
-- Lua fausia-i synthesized demo tracks, A / B faatusatusaga ma otometi DSP / auina atu i fafo suega
+- Fa tulaga faateleina: masani / maoae / Max Faa / Firecracker pa, e faasino -8.0 i -3.5 LUFS
+- Pure faataitaiga-tulaga DSP JavaScript: EQ, taavale, faigata kilipa, tanh saturation, bit-lolomiina, compression / faatapulaaina, BS.1770-4 loudness ma normalization tumutumu moni
+- Faʻamatalaga: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maualuga 300 MB / 10 min)
+- 7 faʻatau atu i fafo (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), faʻatasi ai ma le 4-level ZIP bundle ma le 1600 × 1200 faʻatusatusaga PNG
+- Lua fausia-i synthesized demo ala, A / B faatusatusaga ma otometi DSP / auina atu i fafo tofotofoga
 
 ## Amata vave
 
-Tatala le `index.html` i Chrome / Edge 120+ pe asiasi i le [faʻataʻitaʻiga ola](https://ztolh.github.io/zaomai-studio/).
-Tuu i totonu o se ala po o le filifili se demo, filifili se tulaga, kiliki Amata, faatusatusa A / B ma auina atu i fafo i lau faatulagaga filifilia.
-Suʻega otometi (Note 18+):
+Tatala le `index.html` i le Chrome / Edge 120+ pe asiasi i le [live demo] ((https://ztolh.github.io/zaomai-studio/).
+Fa'aulu mai se pese po'o se fa'ata'ita'iga, filifili se tulaga, kiliki Start, fa'atusatusa le A/B ma auina atu i fafo i lau faatulagaga filifilia.
+Suʻega otometi (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Manaoga
 
-Browser po nei (Chrome / Edge 120+ fautuaina); OGG auina atu i fafo Opus manaomia Chromium ma WebCodecs AudioEncoder.
+Faʻamatalaga faʻaonaponei (Chrome / Edge 120+ fautuaina); OGG Opus auina atu i fafo manaʻomia Chromium ma WebCodecs AudioEncoder.
 
 ## Faʻamatalaga
 
-- O le galuega faatino e pulea leotele (-8 i le -4 LUFS), lea e sili atu nai lo le masani ai o musika tafe: amata i le maualalo o le leo o le faiga ma aloese mai sauniga headphone umi.
-- O le leo e na o le manatuaina o le tab i le taimi nei ma e lē toe lafoina.
+- O le galuega faatino o loo pulea leotele (-8 e uiga i -4 LUFS), mamao i luga o musika tafe masani: amata i le faiga leotele i maualalo ma aloese mai sauniga headphone umi.
+- E na o le manatuaina o le faila o loo iai nei e faaliliu ai leo, ae lē toe lafoina mai.
 
 ## Laisene & Faaunetupe
 
-O le code o le poloketi e leai se laisene tatala-puna; lamejs / LAME ua faaputuina o LGPL-3.0 ⁇ tagai THIRD_PARTY_NOTICES.md.
+O le poloketi code e leai se faʻamaoniga manino o laisene tatala; lamejs / LAME ua tuʻufaʻatasia LGPL-3.0 ⁇ vaʻai THIRD_PARTY_NOTICES.md.
 
 ---
 
