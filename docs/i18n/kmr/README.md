@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB — Browser Loudness Blaster
+# ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-Bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn, bê hêşîn,
+A bi temamî statîk, browser-tenê generator music bilind. Drop li track, hilbijêre a asta xurtbûnê de, û render / export her tiştê xwecihî bi JavaScript DSP. No backend, no uploads, no login ⁇ just open index.html.
 
 ## Taybetî
 
-- Dör sêrîn lêh: Normal / Super / Pro Max / Firecracker Blast, wekî -8.0 wekî -3.5 LUFS
-- Dsp ji bo bê zêr ji JavaScript: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness û true-peak normalization
-- Dîn: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 formata diwîr (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), wek birî 4-level ZIP û birî 1600×1200 comparison PNG
-- Dwerî tê bikin, A/B wekî hêl ve, wekî hêl ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve dîsîn ve ve d
+- Çar astên zêdebûnê: Normal / Super / Pro Max / Firecracker Blast, armanc -8.0 to -3.5 LUFS
+- DSP-ya JavaScript ya asta nimûneyê ya paqij: EQ, drive, hard clip, tanh saturation, bit-crush, compression / limiting, BS.1770-4 loudness and true-peak normalization
+- Inputs: MP3, WAV, FLAC, OGG / OGA, M4A, AAC, Opus, AIFF / AIF, WebM (max 300 MB / 10 min)
+- 7 formatên derhanînê (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), herweha paketa ZIP a 4 asta û 1600 × 1200 berhevdana PNG
+- Du built-in tracks demo synthesized, A / B berhevdana û testên DSP / export automated
 
 ## Destpêkirina Zû
 
-`index.html`ê bi Chrome / Edge 120+ dîjî ya dê bê zêr [live demo](https://ztolh.github.io/zaomai-studio/) bêzêr.
-Bê zêr wek birîn, bê zêr dê bê zêr, wek level, "Start" bêzêr, A/B bêzêr, wek formatê bêzêr.
-Testên otomatik (Node 18+):
+`index.html` di Chrome / Edge 120+ de vekin an jî [live demo] ((https://ztolh.github.io/zaomai-studio/) ziyaret bikin.
+Drop li track an hilbijêre demo, pick a asta, click Start, berhevdana A / B û derhanîna di format te hilbijartin.
+Testên otomatîk (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Pêdiviyên
 
-Browserê modern (Chrome / Edge 120+ dîjî ya dê bê zêr); OGG Opus export ji Chromiumê bi WebCodecs AudioEncoder dîjî ya bê zêr.
+Browser Modern (Chrome / Edge 120+ pêşniyar); OGG Opus export pêdivî bi Chromium bi WebCodecs AudioEncoder.
 
 ## Notên
 
-- Çalakî di bêzêrê -8 tê -4 LUFS, wek normal di streamê: bêzêr bêzêr bêzêr bêzêr bêzêr bêzêr bêzêr.
-- Dîjî di hêvînê bêzêr, bêzêr bêzêr bêzêr bêzêr bêzêr bêzêr.
+- Output bi dengê bilind (-8 ji bo li ser -4 LUFS) mastered, gelekî li jor normal streaming music: dest bi volume sîstema di minimum û dûr rûniştinên headphone dirêj.
+- Audio bi tenê li bîra tab niha de decoded û qet barkirin.
 
 ## License & Credits
 
-Koda projekta bê zêr lê dê bê zêr; lamejs / LAME ji bê zêr LGPL-3.0 — bêzêr THIRD_PARTY_NOTICES.md.
+Kodê projeyê lîsansek çavkaniya vekirî ya zelal nîne; lamejs / LAME LGPL-3.0 e ⁇ bibînin THIRD_PARTY_NOTICES.md.
 
 ---
 

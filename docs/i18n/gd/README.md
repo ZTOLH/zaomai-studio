@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB — Browser Loudness Blaster
+# ZAOMAI LAB ⁇ Blaster Loudness Browser
 
-Àn t-àrd, bìr-àrd, fàilte a’ chlàr a’ chlàr. Dòmhaich an t-àrd, cuimhneach an t-àrd, agus fàilte a’ chlàr le JavaScript DSP. Nì a’ bheag, nì a’ bheag, nì a’ bheag — fàilte index.html.
+Generator ciùil dìreach staitigeach, brabhsair-a-mhàin àrd. Cuir a-steach slighe, tagh ìre dian, agus a thoirt seachad / às-mhalairt a h-uile dad gu h-ionadail le JavaScript DSP. Chan eil cùl-taic, gun luchdachadh suas, gun logadh a-steach ⁇ dìreach fosgladh index.html.
 
 ## Feartan
 
-- Ceilidh a chuireadh a-mhàin: Normal / Super / Pro Max / Firecracker Blast, a’ fheàrr a’ chleas 8.0 i 3.5 LUFS
-- Fàilte a' chleachd an t-samhail JavaScript: EQ, phàirt, clàir, tanh, bit-crush, compression/limiting, BS.1770-4 agus tru-peak normalization
-- Fàiltean: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 fàiltean air aon (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus a 4-uidh ZIP bùrdaidh agus a 1600×1200 comparàth PNG
-- Dà chlàr dòcha agus àbhar a bheil a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’ chlàr agus a’ chlàr a’
+- Ceithir ìrean a 'sìoradh: Normal / Super / Pro Max / Firecracker Blast, ag amas air -8.0 gu -3.5 LUFS
+- DSP JavaScript ìre sampall fìor: EQ, draibhear, clip cruaidh, teannadh tanh, bit-crush, cumadh/riomantas, BS.1770-4 àrd-ùrlar agus àbhaistadh fìor-chruinn
+- Inbhean: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+- 7 cruth às-mhalairt (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), a bharrachd air pacaid ZIP 4 ìre agus PNG coimeas 1600 × 1200
+- Dà tràcaid taisbeanaidh sintiseach a-steach, coimeas A / B agus deuchainnean DSP / às-mhalairt fèin-ghluasadach
 
 ## Tòisich luath
 
-Bheir `index.html` in Chrome / Edge 120+ agus b’ann an [demo live](https://ztolh.github.io/zaomai-studio/) a thàmh.
-Dòbhaid an t-àrdan agus cuimhneachadh an demo, cuimhneachadh an dàta, clàr "Start", comhaid A/B agus iomtach in bìs a chleas.
-Tàmhagail an t-òr (Node 18+):
+Fosgail `index.html` ann an Chrome / Edge 120+ no tadhal air [deama beò](https://ztolh.github.io/zaomai-studio/).
+Cuir a-steach slighe no tagh demo, tagh ìre, cliog Start, coimeas A / B agus às-mhalairt ann an cruth agad a thaghadh.
+Teistean air an toradh a 'cheartachadh
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Riatanasan
 
-Bhrìdeanach (Chrome / Edge 120+ a’ fheàrr); OGG Opus a chlàr a’ chuir iad airgead agus WebCodecs AudioEncoder.
+Brabhsair ùr-nodha (Chrome / Edge 120 + air a mholadh); OGG Opus às-mhalairt a 'feumail Chromium le WebCodecs AudioEncoder.
 
 ## Notaichean
 
-- Tàmhagail a’ chleas a’ chlùs (–8 i mòr –4 LUFS), a’ bheiridh gu bheiridh an t-òr: cuimhneachadh an t-òr a’ chlùs agus cuimhneachadh an t-òr a’ chlùs.
-- Tàmhagail a’ chleas a’ chlùs i mheann an t-àrdan agus a’ chlùs a’ chlùs.
+- Tha toradh air a bhith air a mhaighstir gu fòcail (-8 gu timcheall air -4 LUFS), fada nas àirde na ceòl sruthadh àbhaisteach: tòisich le uimhleachd an t-siostam aig a 'chùis agus seachnadh seisean headphone fada.
+- Tha claisneachd air a de-chòdadh ach ann an cuimhne an tab gnàthach agus cha tèid a luchdachadh suas.
 
 ## Cead & Crìdean
 
-B’ann an t-àrdan a’ chlùs a’ chlùs; a’ chlùs a’ chlùs a’ chlùs a’ chlùs — b’ann an t-àrdan a’ chlùs a’ chlùs.
+Chan eil cead fosgailte soilleir aig còd pròiseact; tha lamejs / LAME air a lìonadh LGPL-3.0 ⁇ faic THIRD_PARTY_NOTICES.md.
 
 ---
 
