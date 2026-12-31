@@ -2,21 +2,21 @@
 
 # ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-Enkola ey'okufuula ennyimba ez'amaanyi, eya browser yokka. Ggyayo ennyimba, gulawo omutindo gwa maanyi, era ggyayo buli kimu mu kifo ky'ekifo nga bakozesa JavaScript DSP. Tewali bbanga, tewali kukyusa, tewali kuyingira ⁇ yagezese index.html.
+Eddoboozi ery'omwanguka erya sitatiki lyokka, erikozesebwa mu browser yokka. Yingiza akayimba, londa omutindo gw'obuzito, era osale/fulumya buli kimu mu kitundu n'enkola ya DSP eya JavaScript. Tewabaawo backend, tewabaawo kusindika, tewali kuyingira ⁇ ggula index.html.
 
 ## Ebintu
 
-- Ensonga nnya ez'okweyongera: Normal / Super / Pro Max / Firecracker Blast, nga zigenda ku -8.0 okutuuka ku -3.5 LUFS
-- DSP ya JavaScript ey'omutindo gwa samples: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
-- Ennyingiza: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 ebitundu eby'okuguza (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), wamu n'ekikopo kya ZIP eky'omutindo 4 ne PNG ey'okufaananya 1600×1200
-- Enkola y'okuteekawo ebitundu bibiri, enjawulo ya A/B n'ebikemo bya DSP/okutumya ebikozesebwa mu ngeri ey'obwesimbu
+- Emitendera ena egigenda gikula: Normal / Super / Pro Max / Firecracker Blast, ekigendererwa -8.0 okutuuka ku -3.5 LUFS
+- Pure sample-level JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
+- Ennyingiza: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (ekigero kya 300 MB / eddakiika 10)
+- Enkola 7 ez'okutambuza (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), wamu n'empapula ya ZIP ey'emirundi 4 era ne PNG ey'okugeraageranya 1600×1200
+- Ebitambi bibiri eby'okulaga ebizimbiddwa, okugeraageranya A/B n'ebigezo bya DSP/okutunda ebya automated
 
 ## Okutandika Amangu
 
-Ggula `index.html` mu Chrome / Edge 120+ oba genda ku [demo live](https://ztolh.github.io/zaomai-studio/).
-Tandikawo ekitundu oba olonde ekifaananyi, kolawo omutindo, kolera ku Start, geraageranya A/B n'otunda mu ngeri gy'oyagala.
-Ebigezo eby'obwesimbu (Node 18+):
+Ggulawo `index.html` mu Chrome / Edge 120+ oba genda ku [live demo] ((https://ztolh.github.io/zaomai-studio/).
+Yingiza akayimba oba londa demo, londa omutendera, sooka okakase Tandika, geraageranya A/B era ogule mu kika ky'olondemu.
+Ebigezo eby'omulembe (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Ebisaanyizo
 
-Browser ey'omulembe (Chrome / Edge 120+ ekiragiddwa); OGG Opus export yeetaaga Chromium ne WebCodecs AudioEncoder.
+Browser ey'omulembe (Chrome / Edge 120+ ekubiddwa); OGG Opus export yeetaaga Chromium ne WebCodecs AudioEncoder.
 
 ## Ebimu ku byo
 
-- Okutandika okufuluma kuyinza okuba nga kwogera waggulu ennyo (-8 okutuuka -4 LUFS), okusinga ennyimba ezisanze: fuba okutandika n'obuzito bw'ensimbi obutonotono era weewale emboozi z'okuwulira.
-- Audio ekikoleddwa mu ndowooza ya tab eno kyokka era terikuzibwa.
+- Okufulumya kussibwa mu ddoboozi ery'omwanguka (-8 okutuuka ku -4 LUFS), okusinga n'eddoboozi ly'ennyimba ezisaasaanira: tandika n'omuwendo gw'olulimi ogusembayo era weewale okuteekawo eddakiika nnyingi.
+- Eddoboozi liggyibwa mu buwandiike mu by'okwerabira kw'akabonero ako era terisindikibwa.
 
 ## License & Credits
 
-Obukodyo bwa pulojekiti tebulina layisensi ya Open Source; lamejs / LAME ekikwatiddwa ye LGPL-3.0 ⁇ laba THIRD_PARTY_NOTICES.md.
+Kkoodi ya pulojekiti terina layisensi eyaggulu; lamejs / LAME erimu LGPL-3.0 ⁇ laba THIRD_PARTY_NOTICES.md.
 
 ---
 
