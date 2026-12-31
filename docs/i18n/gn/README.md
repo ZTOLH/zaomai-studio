@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB ⁇ Puruhára Ñe'ẽñemi
+# ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-Peteĩ puramente estático, navegador-pe g̃uarã añónte, purahéi pu'ae mbarete rehegua generador. Embojuaju peteĩ pista, eiporavo peteĩ nivel de intensidad, ha embojuehe/emondo opaite mba'e localmente JavaScript DSP ndive. Ndaipóri ñemboguejy, noñemboheraguapyvéi, noñemoneĩvéi ⁇ eikutu index.html.
+Peteĩ generator de música purahéi estático, navegador-pe añónte. Eike peteĩ pista, eiporavo peteĩ nivel de intensidad ha embohape / emog̃uahẽ opa mba'e localmente JavaScript DSP ndive. Ndaipóri backend, ndaipóri uploads, ndaipóri login ⁇ embohe'a index.html.
 
 ## Mba'eporã
 
-- Irundy nivel ojupíva: Normal / Super / Pro Max / Firecracker Blast, ohekáva -8.0 a -3.5 LUFS
-- JavaScript DSP puropyre techapyrãme: EQ, disco, hard clip, tanh saturación, bit-crush, compresión/limitado, BS.1770-4 volumen ha normalización pico verdadero
-- Oikéva: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (máximo 300 MB / 10 min)
-- 7 formato de exportación (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), avei peteĩ ZIP aty 4 nivel ha 1600×1200 comparación PNG
-- Mokõi pista de demostración sintetizada, A/B ñembojoja ha prueba automática DSP/export
+- Irundy nivel escala: Normal / Super / Pro Max / Firecracker Explosion, ojehekáva -8.0 a -3.5 LUFS
+- Javascript DSP de nivel muestra purahéiva: EQ, disquete, clip duro, saturación tanh, bit-crush, compresión/limitación, BS.1770-4 alto rendimiento ha normalización verdadera máximo
+- Umi entrada: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (macho 300 MB / 10 min)
+- 7 formato de exportación (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ha avei 4 nivel ZIP aty ha peteĩ PNG comparación 1600×1200
+- Mokõi demo traque sintetizado integrada, comparación A/B ha prueba DSP/export automatizada
 
 ## Oñepyrũ pya'e
 
-Eikutu `index.html` Chrome / Edge 120+-pe térã eike [ñemoambue oikovéva]-pe.
-Eiporavo peteĩ pista térã demo, eiporavo nivel, ejopy Ñepyrũmby, embojoja A/B ha embohekopyahu ne mba'e'okápe.
-Prueba automatizada (nodo 18+):
+Eipuru `index.html` Chrome / Edge 120+-pe térã eike [demo en vivo](https://ztolh.github.io/zaomai-studio/).
+Eipuru peteĩ purahéi térã eiporavo peteĩ demo, eiporavókena peteĩ nivel, eikutu Ñepyrû, embojoja A/B ha ehekombo'e nde jeporavoha formato-pe.
+Prueba automática (nodo 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Requisitos
 
-Browser moderno (Chrome / Edge 120+ ojejeruréva); OGG Opus export oikotevẽ Chromium ndive WebCodecs AudioEncoder.
+Browser moderno (Chrome / Edge 120+ ojeporuva'ekue); OGG Opus exportación oikotevẽ Chromium ndive WebCodecs AudioEncoder.
 
 ## Ñemohenda:
 
-- Ñembosarái oñembopu hatã (-8 guive -4 LUFS peve), hetave umi purahéi streaming jepiveguágui: eñepyrũ volumen sistema-pe sa'ivéramo ha ani embohasa headphone ipukuvéva.
-- Ñehendukatu oñemboguejy mandu'arenda ko'ág̃a oĩvape añónte ha araka'eve noñemboguapýi.
+- Ojejapo mbarete (-8 ha -4 LUFS), tuichaveha música streaming normalidad-gui: emombo'e volumen sistema mínimo ha eheja sesión de auricular puku.
+- Audio oñemboguejyva'erã tab-pe ha ndojehupi mo'ãi.
 
 ## Licencia & Créditos rehegua
 
-Ko apopyrã código ndoguerekói licencia de código abierto; lamejs / LAME oñembyaty LGPL-3.0 ⁇ ehecha THIRD_PARTY_NOTICES.md.
+Ko'ã código proyecto ndoguerekói licencia abierta explícita; lamejs / LAME oñembyatyva'ekue LGPL-3.0 ⁇ ehecha THIRD_PARTY_NOTICES.md.
 
 ---
 
