@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB — Browser ƒe Gbeɖiɖi ƒe Gbeɖiɖimɔ̃
+# ZAOMAI LAB ⁇ Browser Loudness Blaster
 
-Nyatakaka siwo le nuŋɔŋlɔdzesi me la ƒe ɖeɖekpɔkpɔ le woƒe kɔpiwo dzi.
+Enye static, browser-only loud music generator. Do mɔ ɖeka, tia eƒe intensity level, eye na/export nu sia nu le teƒea kple JavaScript DSP. No backend, no uploads, no login ⁇ just open index.html
 
 ## Nɔnɔmeawo
 
-- Ʋu ene siwo le dzidzim ɖe edzi: Ðɔɖɔɖo / Dziŋɔwo / Pro Max / Dzodzo ƒe Kpẽ, si nye -8.0 va ɖo -3.5 LUFS
+- Ʋu ene siwo le dzidzim ɖe edzi: Normal / Super / Pro Max / Firecracker Blast, -8.0 va ɖo -3.5 LUFS
 - Pure sample-level JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
-- Mɔ̃ siwo woɖona: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (xe 300 MB / 10 min)
-- 7 export formats (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), kple 4 level ZIP bundle kple 1600×1200 comparison PNG
+- Nuxexlẽwo: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (xe 300 MB / 10 min)
+- 7 export formats (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus a 4-level ZIP bundle and a 1600×1200 comparison PNG
 - Two built-in synthesized demo tracks, A/B comparison and automated DSP/export tests
 
 ## Dze egɔme kaba
 
-Ʋu `index.html` le Chrome / Edge 120+ me alo yi [dzidzimeɖeɖedzia](https://ztolh.github.io/zaomai-studio/).
-Ɖo ha aɖe alo tia demo, tia toƒe aɖe, zi Start dzi, tsɔ A/B sɔ kple wo nɔewo eye nàtsɔ wò format si nètia la aŋlɔe.
-Numetoto ƒe mɔ̃ (Node 18+):
+Ʋu `index.html` le Chrome / Edge 120+ alo nàyi [live demo] ((https://ztolh.github.io/zaomai-studio/).
+Ɖo ha aɖe alo tia demo, tia toƒe aɖe, zi Start dzi, tsɔe sɔ kple A/B eye nàtsɔe aɖo wò mɔ̃a me.
+Numetotowo (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -28,12 +28,12 @@ Egbegbe browser (Chrome / Edge 120+ recommended); OGG Opus export bia Chromium k
 
 ## Ŋɔŋlɔwo
 
-- Wowɔa gbea ƒe ɖiɖime nyuie (-8 va ɖo -4 LUFS), si kɔ boo wu haƒoƒo siwo woƒona le mɔ̃ dzi: dze egɔme kple haƒoƒoa ƒe kɔkɔme si mede o eye nàƒo asa na toƒoha siwo me woƒona nu didi.
-- Wodzea gbeɖiɖiwo gɔme le tab si li fifia ƒe susu me ko eye womedaa wo ɖe edzi gbeɖe o.
+- Wowɔa gbea ƒe ɖiɖime nyuie (-8 va ɖo -4 LUFS), si kɔ boo wu haƒoƒo siwo woƒona edziedzi: dze egɔme kple haƒoƒoa ƒe agbɔsɔsɔme si le sue wu eye nàƒo asa na toƒoƒomɔ̃wo zazã ɣeyiɣi didi.
+- Wodzea gbeɖiɖiwo gɔme le tab si me wole la ƒe susu me ko eye womedaa wo ɖe edzi gbeɖe o.
 
 ## Mɔɖeɖe & Gaɖenɔnɔ
 
-Mɔɖegbalẽ aɖeke mele dɔa ƒe kɔpi si dze ƒã be woatsɔ awɔ dɔe o; bundled lamejs / LAME nye LGPL-3.0 — kpɔ THIRD_PARTY_NOTICES.md.
+Dɔwɔɖua ƒe asitelefon la meʋu o; lamejs / LAME le LGPL-3.0 ⁇ kpɔ THIRD_PARTY_NOTICES.md.
 
 ---
 

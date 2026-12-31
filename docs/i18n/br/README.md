@@ -2,21 +2,21 @@
 
 # ZAOMAI LAB — Browser Loudness Blaster
 
-Ur c'heflusker sonerezh kreñv a-walc'h, evit ar merdeer hepken. Lakaat un heuliad, dibab ul live nerzh, ha reiñ/ezporzhiañ pep tra lec'hel gant JavaScript DSP. N'eus backend ebet, n'eus pellgargadenn ebet, n'eus kennask ebet — digeriñ index.html hepken.
+Un generadore ar gweled ar brezhoneg, ar brezhoneg. Drogad ar gweled, koum ar niver, eus ar gweled ar gweled ar gweled. Zot ar gweled, zot ar gweled, zot ar gweled — just open index.html.
 
 ## Perzhioù
 
-- Pevar live kreskiñ: Normal / Super / Pro Max / Firecracker Blast, o klask -8.0 da -3.5 LUFS
-- JavaScript DSP live skouer glan: EQ, lenner, klip kalet, saturadur tanh, bit-crush, gwaskañ/bevenniñ, kreñvder BS.1770-4 ha normalizadur gwir-pik
-- Mont e-barzh: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (300 MB d'ar muiañ / 10 munutenn)
-- 7 stumm ezporzhiañ (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ouzhpenn ur pakad ZIP 4 live hag ur PNG keñveriañ 1600×1200
-- Daou hent demo sintezet enkorfet, keñveriañ A/B ha testennoù DSP/ezporzhiañ emgefre
+- Bar eus ar gweled: Normal / Super / Pro Max / Firecracker Blast, koum -8.0 eus -3.5 LUFS
+- Gweled ar gweled ar gweled ar gweled: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 ar gweled eus ar gweled ar gweled
+- Gweled: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+- 7 gweled ar gweled (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus un bundel ar gweled ar gweled eus un PNG ar gweled 1600×1200
+- Deu gweled ar gweled ar gweled, A/B koum eus ar gweled ar gweled ar gweled
 
 ## Loc' hañ buan
 
-Digeriñ `index.html` e Chrome / Edge 120+ pe gweladenniñ an [live demo](https://ztolh.github.io/zaomai-studio/).
-Lakait un ton pe dibabit un demo, dibabit ul live, klikit war Start, keñveriit A/B hag ezporzhiit er stumm dibabet ganeoc'h.
-Testennoù emgefre (Nodenn 18+):
+Ouzhenn `index.html` an Chrome / Edge 120+ a zo ar [demo live](https://ztolh.github.io/zaomai-studio/).
+Drogou e track, e c'hoz un demo, e choch e nivel, klick "Start", e compare A/B e exportez e format evez evez.
+Gwirioù automatik (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Reoù ret
 
-Merdeer modern (Chrome / Edge 120+ erbedet); Ret eo kaout Chromium gant WebCodecs AudioEncoder evit ezporzhiañ OGG Opus.
+Browser modern (Chrome / Edge 120+ a zo ar gweled); e export OGG Opus e c'hoz Chromium a WebCodecs AudioEncoder.
 
 ## Notenn
 
-- Mestroniet eo an disoc'h kreñv (-8 da war-dro -4 LUFS), kalz uheloc'h eget ar sonerezh streaming normal: krogit gant mouezh ar reizhiad da nebeutañ ha diwallit ouzh ar prantadoù hir gant ar c'hefluskerioù.
-- N'eo digodet ar son nemet e memor an ivinell bremanel ha ne vez ket pellgarget biskoazh.
+- E output e noz e kouez (-8 e kouez -4 LUFS), e bann e normal e muzik stream: dwezh e volume e sistem e minimum e evit e session e long e headphone.
+- E audio e dekodat e vez e mèm e tab e n'arre e kloz.
 
 ## Aotre & titouroù
 
-N'eus aotre digor splann ebet gant kod ar raktres; bundled lamejs / LAME is LGPL-3.0 — see THIRD_PARTY_NOTICES.md.
+E kouez e projech e noz e licence e open-source; e lamejs / LAME e c'hoz LGPL-3.0 — kouez THIRD_PARTY_NOTICES.md.
 
 ---
 

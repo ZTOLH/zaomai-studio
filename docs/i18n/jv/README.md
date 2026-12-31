@@ -2,21 +2,21 @@
 
 # ZAOMAI LAB — Browser Loudness Blaster
 
-A murni statis, browser-mung generator musik banter. Selehake trek, pilih tingkat intensitas, lan render/ekspor kabeh kanthi lokal nganggo JavaScript DSP. Ora ana backend, ora ana unggahan, ora mlebu log — mung mbukak index.html.
+Generator suara gedhe sing mlebu browser, tanpa komponen backend, tanpa upload, tanpa login — cukup buka index.html.
 
 ## Fitur
 
-- Papat tingkat eskalasi: Normal / Super / Pro Max / Firecracker Blast, target -8.0 nganti -3.5 LUFS
-- DSP JavaScript tingkat conto murni: EQ, drive, klip hard, saturasi tanh, bit-crush, kompresi / mbatesi, BS.1770-4 swara lan normalisasi puncak sejati
-- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maksimal 300 MB / 10 menit)
-- 7 format ekspor (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ditambah paket ZIP 4 tingkat lan 1600 × 1200 perbandingan PNG
-- Loro trek demo sing disintesis, perbandingan A / B lan tes DSP / ekspor otomatis
+- Empat tingkatan sing naik: Normal / Super / Pro Max / Firecracker Blast, nyasar -8.0 sampeh -3.5 LUFS
+- DSP JavaScript sing murni tingkat sampel: EQ, drive, hard clip, tanh saturation, bit-crush, kompresi/limiting, BS.1770-4 loudness lan normalisasi true-peak
+- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (maks 300 MB / 10 menit)
+- 7 format ekspor (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus paket ZIP 4 tingkat lan PNG perbandingan 1600×1200
+- Dua trek demo sing dibangun internal, perbandingan A/B lan uji otomatis DSP/ekspor
 
 ## Wiwit cepet
 
-Bukak `index.html` ing Chrome / Edge 120+ utawa ngunjungi [live demo] ((https://ztolh.github.io/zaomai-studio/).
-Drop ing trek utawa milih demo, pilih tingkat, klik Mulai, mbandhingaké A / B lan ngekspor ing format sing dipilih.
-Tes otomatis (Node 18+):
+Opsi `index.html` ing Chrome / Edge 120+ aja, atawa kunjungi [demo langsung](https://ztolh.github.io/zaomai-studio/).
+Drop track aja, atawa pilih demo, pilih level, klik Start, bandingkan A/B, lanjutkeu eksport den kana format sing dipilih.
+Uji otomatis (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Syarat
 
-Browser modern (Chrome / Edge 120+ dianjurake); Ekspor OGG Opus mbutuhake Chromium kanthi WebCodecs AudioEncoder.
+Browser modern (Chrome / Edge 120+ disarankan); eksport OGG Opus penting Chromium nganggo WebCodecs AudioEncoder.
 
 ## Cathetan
 
-- Output dikuasai kanthi banter (-8 nganti udakara -4 LUFS), luwih dhuwur tinimbang musik streaming normal: wiwiti kanthi volume sistem minimal lan aja nganti sesi headphone sing dawa.
-- Audio mung didhekode ing memori tab saiki lan ora tau diunggah.
+- Output diatur kuat (-8 sampai sekitar -4 LUFS), jauh lebih tinggi tinimbang musik streaming biasa: mulai den kana volume sistem minimum, lanjutkeu hindari sesi headphone panjang.
+- Audio di-decode mungkina ing memorinya sing dipakai den kana tab sekarang, ana jadi tidak dikirim.
 
 ## Lisensi & Kredit
 
-Kode proyek ora duwe lisensi sumber terbuka sing eksplisit; bundled lamejs / LAME punika LGPL-3.0 - ndeleng THIRD_PARTY_NOTICES.md.
+Kode proyek ora punya lisensi open-source eksplisit; lamejs/LAME sing dibawa dina LGPL-3.0 — lihat THIRD_PARTY_NOTICES.md.
 
 ---
 

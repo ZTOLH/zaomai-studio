@@ -2,21 +2,21 @@
 
 # ZAOMAI LAB — Browser Loudness Blaster
 
-Čisto statický generátor hlasnej hudby iba v prehliadači. Vložte stopu, vyberte úroveň intenzity a všetko vykresľujte/exportujte lokálne pomocou JavaScript DSP. Žiadny backend, žiadne nahrávanie, žiadne prihlásenie – stačí otvoriť index.html.
+Prečisto statický, len pre prehľadávateľný generátor hlasového zvuku. Vložte záznam, vyberte úroveň intenzity a vytvorte/exportujte všetko lokálne pomocou JavaScript DSP. Bez backendu, bez nahrávania, bez prihlásenia – len otvorite index.html.
 
 ## Vytváranie
 
-- Štyri eskalujúce úrovne: Normal / Super / Pro Max / Firecracker Blast, zacielenie -8,0 až -3,5 LUFS
-- JavaScript DSP na úrovni čistej vzorky: EQ, pohon, pevný klip, saturácia tanh, bit-crush, kompresia/obmedzenie, hlasitosť BS.1770-4 a normalizácia skutočných špičiek
+- Štyri stúpajúce úrovne: Normálna / Super / Pro Max / Firecracker Blast, cieľom je -8,0 do -3,5 LUFS
+- Pura úroveň vzorky JavaScript DSP: EQ, drive, tvrdý klipl, tanh nasycenie, bit-crush, kompresia/limitovanie, BS.1770-4 hlasitosť a pravdivá vrcholová normalizácia
 - Vstupy: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
-- 7 exportných formátov (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus 4-úrovňový balík ZIP a porovnávacie PNG s rozlíšením 1600×1200
-- Dve vstavané syntetizované demo stopy, porovnanie A/B a automatické DSP/exportné testy
+- 7 exportných formátov (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus 4-úrovňový ZIP balík a porovnávacia PNG veľkosťou 1600×1200
+- Dve vložené syntetizované demonstračné trasy, A/B porovnanie a automatizované testy DSP/exportu
 
 ## Rýchly začiatok
 
-Otvorte `index.html` v prehliadači Chrome / Edge 120+ alebo navštívte [živú ukážku] (https://ztolh.github.io/zaomai-studio/).
-Pustite si skladbu alebo si vyberte ukážku, vyberte úroveň, kliknite na Štart, porovnajte A/B a exportujte vo vami zvolenom formáte.
-Automatizované testy (Uzol 18+):
+Otvor `index.html` v Chrome / Edge 120+ alebo navštívte [live demo](https://ztolh.github.io/zaomai-studio/).
+Vložte trakt alebo vyberte demonstráciu, zvoľte úroveň, kliknite na Start, porovnajte A/B a exportujte do zvoleného formátu.
+Automatizované testy (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Požiadavky
 
-Moderný prehliadač (odporúča sa Chrome / Edge 120+); Export OGG Opus vyžaduje Chromium s WebCodecs AudioEncoder.
+Moderný prehliadač (Chrome / Edge 120+ odporúčaný); export OGG Opus vyžaduje Chromium s WebCodecs AudioEncoder.
 
 ## Poznámky
 
-- Výstup je zvládnutý nahlas (-8 až asi -4 LUFS), čo je oveľa viac ako bežné streamovanie hudby: začnite s minimálnou hlasitosťou systému a vyhnite sa dlhým reláciám slúchadiel.
-- Zvuk sa dekóduje iba v pamäti aktuálnej karty a nikdy sa neodovzdá.
+- Výstup je zvukovo základný (–8 do približne –4 LUFS), veľmi nad normálnym streamovaním hudby: začnite s minimálnym systémovým hlasom a vyhodzte dlhé sessiony na uši.
+- Zvuk je dekódovaný len v pamäti aktuálneho záložného okna a nikdy nie je odoslaný.
 
 ## Licencia a kreditné prostriedky
 
-Kód projektu nemá explicitnú licenciu na otvorený zdroj; pribalený lamejs / LAME je LGPL-3.0 – pozri THIRD_PARTY_NOTICES.md.
+Kód projektu nemá explicitný licenčný základ; balený lamejs / LAME je pod LGPL-3.0 – pozrite si THIRD_PARTY_NOTICES.md.
 
 ---
 
