@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB ⁇ Browser Loudness Blaster
+# ZAOMAI LAB ⁇ Ibikoresho byo gupima urusaku
 
-Igikoresho cy'umuzika gihamye gusa, gitangwa mu mushakisha gusa. Kanda ku murongo, hitamo urwego rw'uburemere, hanyuma ujye ukora / wohereze ibintu byose ahagana aho ukoresheje JavaScript DSP. Nta nyuma, nta kuzamura, nta kwinjira ⁇ fungura index.html gusa.
+Gahunda yo gukora umuziki mu ijwi riranguruye, ikora gusa kuri mushakisha. Kureka umurongo, ugahitamo urwego rwimbaraga, hanyuma ugatanga / kohereza ibintu byose aho uherereye hamwe na JavaScript DSP. Nta backend, nta kohereza, nta kwinjira ⁇ fungura index.html.
 
 ## Imirimo
 
-- Ibipimo bine bikomeza kwiyongera: Normal / Super / Pro Max / Firecracker Blast, bigamije -8.0 kugeza -3.5 LUFS
-- DSP JavaScript y'icyitegererezo cyoroheje: EQ, diski, clip nzima, saturation ya tanh, bit-crush, compression/limiting, BS.1770-4 loudness na true peak normalization
-- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (iburebure bwa MB 300 / 10 min)
-- 7 amashusho yo kohereza hanze (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), hamwe n'urubuga rw'amabaruwa rw'indangamuntu rw'ibice bine na PNG y'urugero rwa 1600 × 1200
-- Imyitozo ibiri ya demo yashyizwe mu nzu, ugereranya A / B no gupima DSP / kohereza hanze
+- Amashami ane y'inyongera: Ibisanzwe / Super / Pro Max / Firecracker Blast, igamije -8.0 kugeza -3.5 LUFS
+- Icyitegererezo cyuzuye cya JavaScript DSP: EQ, disiki, hard clip, tanh saturation, bit-crush, compression / limiting, BS.1770-4 loudness na true-peak normalisation
+- Ibyinjira: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+- Imiterere 7 yo kohereza (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), hiyongereyeho inyandiko ya ZIP y'ibyiciro 4 hamwe na 1600 × 1200 igereranya PNG
+- Inzira ebyiri zubatswe muri synthesized demo, A / B kugereranya na automated DSP / ibizamini byo kohereza hanze
 
 ## Gutangira vuba
 
-Fungura `index.html` muri Chrome / Edge 120+ cyangwa se ugende kuri [demo live](https://ztolh.github.io/zaomai-studio/).
-Shyiraho umuziki cyangwa uhitemo igitaramo, hitamo urwego, kanda Start, ugereranye A / B hanyuma wohereze mu buryo watoranyije.
-Ibikoresho by'ubushakashatsi
+Fungura `index.html` muri Chrome / Edge 120+ cyangwa usuye [live demo] ((https://ztolh.github.io/zaomai-studio/).
+Shyiraho indirimbo cyangwa uhitemo demo, hitamo urwego, kanda Gutangira, ugereranye A / B no kohereza muburyo wahisemo.
+Ibizamini byikora (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Ibyo usabwa
 
-Porogaramu yo gusesengura ya none (Chrome / Edge 120+ ni byiza); OGG Opus yoherezwa hanze ikenera Chromium ifite WebCodecs AudioEncoder.
+Mushakisha igezweho (Chrome / Edge 120+ byasabwe); OGG Opus kohereza bisaba Chromium hamwe na WebCodecs AudioEncoder.
 
 ## Ibimenyetso
 
-- Umusaruro utegurwa mu ijwi riranguruye (-8 kugeza hafi -4 LUFS), hejuru cyane y'umuzika usanzwe ukoreshwa: tangira ufite umuvuduko w'umurongo muto kandi wirinde ibiganiro birebire bya za headphone.
-- Amajwi asomwa mu buryo bw'ububiko gusa mu butumwa bwo ku rubuga, kandi ntiyigera ashyirwa kuri interineti.
+- Ibisohoka bigenzurwa cyane (-8 kugeza hafi -4 LUFS), birenze kure umuziki usanzwe: tangira hamwe nubunini bwa sisitemu ku gipimo cyo hasi kandi wirinde amasomo maremare ya headphone.
+- Amajwi asobanurwa gusa mubyibuke bya tabu ya none kandi ntabwo yigeze yoherezwa.
 
 ## Imirimo y'ubucuruzi
 
-Code y'umushinga nta ruhushya rwanditse rwo gukora isoko ryuguruye; lamejs / LAME yafunzwe ni LGPL-3.0 ⁇ reba THIRD_PARTY_NOTICES.md.
+Kodegisi y'umushinga ntabwo ifite uruhushya rwihariye rw'isoko ifunguye; lamejs / LAME iherekejwe na LGPL-3.0 ⁇ reba THIRD_PARTY_NOTICES.md.
 
 ---
 
