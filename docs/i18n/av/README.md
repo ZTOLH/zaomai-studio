@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ Browser Loudness Blaster
+# ZAOMAI LAB — Браузералъул г1емераблъи
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ ️ ⁇ 🔥 ⁇ ️ ⁇ 💪 ⁇ ️ ⁇ ⁇ ️ ⁇ ⁇ ️ ⁇ 
+ЦIикIкIун статикаялъулъ, браузералдаго гIуцIараб кIудияб музыкалияб генератор. Трек бачунеб буго, цIакълъи босулеб даражаги сайгъат гьабула/хIалтIизабула локально JavaScript DSP-ялдалъун. Баккенд гьечIо, юкабалги гьечIе, логинги гьечIей - рагьизе ккола index.html
 
 ## ФункцIиял
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
--  ⁇ Pure sample-level JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
--  ⁇ ⁇ ⁇: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
--  ⁇ 7 formats d'exportation (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus un bundle ZIP à 4 niveaux et une comparaison PNG 1600×1200
--  ⁇ Two built-in synthesized demo tracks, A/B comparison and automated DSP/export tests
+- КIиго даража: Нормалияб / Супер / Про Макс / Фейерверк, -8.0-3.5 LUFS
+- EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness and true-peak normalization
+- Инкибал: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (макс. 300 Мб / 10 мин)
+- 7 экспорталъул форматал (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ва 4-дебютияб ZIP бундегги 1 600×1 200 хIисаб гьабулев PNGги
+- 2 гIуцIараб синтез гьабураб демонстрационияб трек, A/B-ги хIисабалде боси ва автоматизированные DSP/экспортные тесты
 
 ## ЦIикIкIун байбихьи
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ 🏻 ⁇ ♂️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼 ♂️ ⁇ ♀️ ⁇ ♀️
- ⁇ (Node 18+):
+Цо-цо анкьго соналъул цебе, гьеб букIана гIемераб ва цIакъ лъикIаб.
+ТIаде босизе буго рокьи, ялъуни сайгъат гьабизе ккола, даражаги чIезабизе ккола, Алжан цIикIкIине ккола, A/B-ялда данде къеркьезе ккола ва тIалаб гьабураб форматалда экспорт гьабичIого.
+Автоматизированные тесты (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Требования
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ 🔥 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+ХIалтIизе ккола заманалъулаб браузер (Chrome/Edge 120+ рекомендованный); OGG Opus экспорталъе хIажат буго Chromium ва WebCodecs AudioEncoder.
 
 ## Нужные заметки
 
--  ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ 
+- МахIаразда релълъараб маг1ишат буго (-8 -4 LUFS), г1адатияб музыкаялъул х1алт1иялдасаги ц1ик1к1ун: системаялъул к1варалъул цоцалъе бачине ва ч1ух1арал сеансазулъ т1адвуссун.
+- Аудио кодировка гьабизе ккола текIалъулаб инвентарьалъул мехриялда ва гьеб букIинчIо тIаде босизе.
 
 ## Лицензиял ва сертификациял
 
- ⁇ see THIRD_PARTY_NOTICES.md.
+Проекталъул кодалда гьечIо релълъарал гIуцIи-гIуц1араб лицензия; бунделд ламейс / ЛАМЭ буго LGPL-3.0 — кколев THIRD_PARTY_NOTICES.md.
 
 ---
 

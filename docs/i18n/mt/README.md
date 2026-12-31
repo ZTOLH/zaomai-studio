@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB ⁇ Browser Loudness Blaster
+# ZAOMAI LAB — Browser Loudness Blaster
 
-Ġeneratur tal-mużika qawwija purament statiku, għall-brawżer biss. Daħħal track, agħżel livell ta 'intensità, u renderja / esporta kollox lokalment b'DSP JavaScript. L-ebda backend, l-ebda uploads, l- ebda login ⁇ sempliċement ftuħ index.html.
+Generator tal-musika b’ħajt bil-karatteristika, bil-ħajt tal-browżer. Jikbru il-karatteristika, jippreżenta il-ħajt, u jkunu l-ħajt lokal bil-DSP tal-JavaScrip. Għal kien ġewwa, għal kien upload, għal kien login — jkunu jkunu jkunu jkunu jkunu index.html.
 
 ## Karatteristiċi
 
-- Erba 'livelli li jiżdiedu: Normal / Super / Pro Max / Firecracker Blast, jimmiraw għal -8.0 sa -3.5 LUFS
-- DSP JavaScript pur ta' livell ta' kampjun: EQ, drive, hard clip, saturazzjoni tanh, bit-crush, kompressjoni/limitazzjoni, loudness BS.1770-4 u normalizzazzjoni tal-quċċata vera
-- Inputs: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (massimu 300 MB / 10 min)
-- 7 formati ta' esportazzjoni (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), flimkien ma' pakkett ZIP b'4 livelli u tqabbil tal-PNG ta' 1600 × 1200
-- Żewġ binarji ta' dimostrazzjoni sintetizzati inkorporati, paragun A/B u testijiet awtomatiċi DSP/esportazzjoni
+- Qiegħa tal-ħajt: Normal / Super / Pro Max / Firecracker Blast, li jkunu b’-8.0 f’-3.5 LUFS
+- DSP tal-JavaScrip bil-karatteristika tal-mużik: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness u normalization tal-ħajt tal-ħajt
+- Input: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+- 7 format tal-eksport (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), plus bundle ZIP bil-karatteristika tal-ħajt u PNG tal-karatteristika 1600×1200
+- Dużi karatteristika tal-musika tal-karatteristika, A/B comparison u testi tal-DSP/eksport automatizzati
 
 ## Bidu malajr
 
-Iftaħ `index.html` f'Chrome / Edge 120+ jew żur il- [demo live] ((https://ztolh.github.io/zaomai-studio/).
-Iddisponi f'track jew agħżel demo, agħżel livell, ikklikkja Start, iqabbel A / B u esporta fil-format magħżul tiegħek.
-Testijiet awtomatizzati (Nodu 18+):
+Open `index.html` fil-Chrome / Edge 120+ jew ikkun il-karatter [live demo](https://ztolh.github.io/zaomai-studio/).
+Jekk jekk il-karatter jew ikkun il-demo, selezzjoni il-levell, klick Start, kompara A/B u eksporta fil-format li tajjeb.
+Test automatizzati (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Rekwiżiti
 
-Browser modern (Chrome / Edge 120+ rakkomandat); L-esportazzjoni ta 'OGG Opus teħtieġ Chromium b'WebCodecs AudioEncoder.
+Browser modern (Chrome / Edge 120+ imħabba); eksport OGG Opus jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu
 
 ## Noti
 
-- L-output huwa mmasterjat b'ħoss qawwi (-8 sa madwar -4 LUFS), ferm ogħla mill-mużika streaming normali: ibda bil-volum tas-sistema fil-minimu u evita sessjonijiet twal tal-headphone.
-- L-awdjo huwa dekodjat biss fil-memorja tat-tab kurrenti u qatt ma jitgħabba.
+- Il-karatteristika tal-istar ta’ output hija ġewwa (−8 f’kun 4 LUFS), ġewwa il-musika normali tal-istar: jkunu l-istar tal-sistema f’kumminu u jkunu ħajt il-karatteristika tal-istar tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika tal-istar tal-karatteristika
+- Il-karatteri tal-audio jikbru fil-memorja tal-karba aktar u jikbru m’kunu.
 
 ## Il-liċenzja u l-krediti
 
-Il-kodiċi tal-proġett m'għandux liċenzja espliċita b'sors miftuħ; lamejs / LAME magħqudin huwa LGPL-3.0 ⁇ ara THIRD_PARTY_NOTICES.md.
+Il-kod tal-projett jikbru l-licenza tal-opensource; il-lamejs / LAME li jkunu f’kum il-licenza LGPL-3.0 — jikbru THIRDPARTY_NOTICES.md.
 
 ---
 

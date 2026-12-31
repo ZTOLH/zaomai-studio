@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ZAOMAI LAB ⁇ Nchọgharị Loudness Blaster
+# ZAOMAI LAB — Bọrọ Ọmụ Ọmụ Ebe
 
-Onye na-emepụta egwu dị oke egwu, naanị ihe nchọgharị. Wụnye egwu, họrọ ọkwa ike, ma nye / mbupụ ihe niile na mpaghara na JavaScript DSP. Enweghị azụ, enweghị ebugote, enweghị nbanye ⁇ naanị mepee index.html.
+Ezi ebe nke, ebe na ezi ebe na ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi ebe na ezi
 
 ## Ihe Ndị Dị Mkpa
 
-- Anọ na-arịwanye elu: Nkịtị / Super / Pro Max / Firecracker Blast, lekwasịrị anya -8.0 ka -3.5 LUFS
-- Dị ọcha sample-larịị JavaScript DSP: EQ, mbanye, ike clip, tanh saturation, bit-crush, mkpakọ / ịmachi, BS.1770-4 loudness na ezi-elu normalization
-- Ntinye: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (ihe ruru 300 MB / 10 min)
-- 7 usoro mbupụ (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), gbakwunyere ngwugwu ZIP 4-larịị na 1600 × 1200 ntụnyere PNG
-- Abụọ wuru na-synthesized ngosi tracks, A / B tụnyere na akpaghị aka DSP / mbupụ ule
+- Eze ebe 4, Normal / Super / Pro Max / Firecracker Blast, ebe -8.0 ihe -3.5 LUFS
+- Pure sample-level JavaScript DSP: EQ, drive, hard clip, tanh saturation, bit-crush, compression/limiting, BS.1770-4 loudness na true-peak normalization
+- Ezi ezi: MP3, WAV, FLAC, OGG/OGA, M4A, AAC, Opus, AIFF/AIF, WebM (max 300 MB / 10 min)
+- 7 ebe egwu (WAV 16/24/32f, MP3, FLAC, OGG Opus, AIFF), ezi ebe 4-level ZIP na 1600×1200 ebe ezi PNG
+- Eze ezi ebe ebe na, A/B ebe na, na ebe ezi ebe na ebe na Dsp/Export test
 
 ## Malite Ngwa ngwa
 
-Mepee `index.html` na Chrome / Edge 120+ ma ọ bụ gaa na [ndụ ngosi] ((https://ztolh.github.io/zaomai-studio/).
-Kwụpụ n'ime egwu ma ọ bụ họrọ ngosi, họrọ ọkwa, pịa Malite, tụnyere A / B na mbupụ na usoro ị họọrọ.
-Ule na-akpaghị aka (Node 18+):
+Ezi ebe `index.html` na Chrome / Edge 120+ au ezi ebe [live demo](https://ztolh.github.io/zaomai-studio/)
+Ora eti ebe, ezi ebe eti ebe, ezi ebe eti ebe, ezi ebe eti ebe, ezi ebe eti ebe
+Ezi ebe ebe (Node 18+):
 ```bash
 node test/dsp.test.cjs
 node test/export.test.cjs
@@ -24,16 +24,16 @@ node test/export.test.cjs
 
 ## Ihe Ndị A Chọrọ
 
-Ihe nchọgharị ọgbara ọhụrụ (Chrome / Edge 120+ akwadoro); OGG Opus mbupụ chọrọ Chromium na WebCodecs AudioEncoder.
+Ezi ebe ebe (Chrome / Edge 120+ ezi ebe), OGG Opus ebe ebe ezi ebe ebe ezi ebe WebCodecs AudioEncoder
 
 ## Ihe odide
 
-- A na-achịkwa mmepụta dị elu (-8 ruo ihe dịka -4 LUFS), nke dị n'elu egwu egwu nkịtị: malite na ụda usoro na opekempe ma zere ogologo oge ekweisi.
-- A na-edozi ụda naanị n'ime ebe nchekwa taabụ ugbu a ma ọ dịghị ebugo ya.
+- Ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe ebe e
+- Ezi ezi ebele na ọgụgụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na
 
 ## Akwụkwọ ikike & Ebe E Si Nweta
 
-Koodu oru ngo enweghi ikikere mepere emepe; lamejs / LAME a na-agbakọ bụ LGPL-3.0 ⁇ lee THIRD_PARTY_NOTICES.md.
+Ezi ezi na project na ebe ezi ezi ebe ezi na ebe ezi ezi; ebe ezi na lamejs / LAME na LGPL-3.0 — ebe THIRD_PARTY_NOTICES.md.
 
 ---
 
